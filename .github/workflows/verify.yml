@@ -1,0 +1,41 @@
+name: Verify formalization
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - name: Free disk space for Lean build artifacts
+        # The hosted Ubuntu image includes an Android SDK this job does not use.
+        run: sudo rm -rf /usr/local/lib/android
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up the pinned Lean toolchain
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          lake-package-directory: lean-bcck
+          auto-config: 'false'
+          build: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'false'
+      - name: Verify sources, build, and audit axioms
+        run: bash lean-bcck/scripts/ci.sh
+      - name: Upload verification reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: bcck-verification
+          path: build/lean-bcck/ci/
+          if-no-files-found: ignore
+          retention-days: 14

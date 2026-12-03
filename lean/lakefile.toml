@@ -1,0 +1,16 @@
+name = "pam"
+version = "0.1.0"
+defaultTargets = ["PAM"]
+buildDir = "../build/lean"
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "079459b14868f2c41fe80848321a4f152c8739b3"
+
+[[lean_lib]]
+name = "PAM"

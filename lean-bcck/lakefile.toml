@@ -1,0 +1,15 @@
+name = "bcck"
+version = "0.1.0"
+defaultTargets = ["BCCK"]
+buildDir = "../build/lean-bcck"
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "pam"
+path = "../lean"
+
+[[lean_lib]]
+name = "BCCK"

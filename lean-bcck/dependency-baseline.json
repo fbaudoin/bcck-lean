@@ -1,0 +1,19 @@
+{
+  "schema": "bcck-local-dependency-baseline/v1",
+  "verified_base_commit": "3cc99baf9b347ebcef5d1da462251ec7bb9445aa",
+  "package": "pam",
+  "path": "../lean",
+  "lean_toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib_rev": "079459b14868f2c41fe80848321a4f152c8739b3",
+  "existing_pin_sha256": {
+    "lean-toolchain": "11c697aebe5b539d74f5069e497a588e7dfab1c4eeb74313f28357e351c55ca3",
+    "lakefile.toml": "4d6fd9ce8340cae0876d180b877631127efd3e08da5bae8ffc9073627573e4ec",
+    "lake-manifest.json": "a0daef7f1b5572950fba7de391cc1f3afcc0c11229f169bcc158f61d3cc05a10"
+  },
+  "paper_source": "references/BaudoinChenChenKjaersgaard/arXiv.tex",
+  "paper_source_sha256": "957bf27ae6bdaed92397cd8a27051c986d2dcd5f61b759af2f02ecd75916f591",
+  "imported_module": "PAM.ContractiveEvolutionResolvent",
+  "module_source_sha256": "c41aed2f8aa939e889899c789410ec2f9afcc01a9beaafeb42619c594903b544",
+  "coverage": "bootstrap import only; no BCCK theorem claimed",
+  "bcck_manifest_sha256": "2c33f81719ac40f5ffc6467fd5582245653cd58f0fda0d47cffe74d83e54a9c1"
+}

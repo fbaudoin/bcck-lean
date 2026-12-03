@@ -1,0 +1,307 @@
+\begin{thebibliography}{10}
+
+\bibitem{AlbertsKhaninQuastel2014}
+T.~Alberts, K.~Khanin, and J.~Quastel.
+\newblock The continuum directed random polymer.
+\newblock {\em J. Stat. Phys.}, 154(1--2):305--326, 2014.
+
+\bibitem{Besov1}
+P.~Alonso-Ruiz, F.~Baudoin, L.~Chen, L.~Rogers, N.~Shanmugalingam, and
+  A.~Teplyaev.
+\newblock Besov class via heat semigroup on {D}irichlet spaces {I}: {S}obolev
+  type inequalities.
+\newblock {\em J. Funct. Anal.}, 278(11):108459, 2020.
+
+\bibitem{Besov3}
+P.~Alonso-Ruiz, F.~Baudoin, L.~Chen, L.~Rogers, N.~Shanmugalingam, and
+  A.~Teplyaev.
+\newblock Besov class via heat semigroup on {D}irichlet spaces {III}: {BV}
+  functions and sub-{G}aussian heat kernel estimates.
+\newblock {\em Calc. Var. Partial Differential Equations}, 60(5):Paper No. 170,
+  2021.
+
+\bibitem{BalanChen2018}
+R.~M. Balan and L.~Chen.
+\newblock Parabolic {A}nderson model with space-time homogeneous {G}aussian
+  noise and rough initial condition.
+\newblock {\em J. Theoret. Probab.}, 31(4):2216--2265, 2018.
+
+\bibitem{Barlow1998}
+M.~T. Barlow.
+\newblock Diffusions on fractals.
+\newblock In {\em Lectures on probability theory and statistics
+  ({S}aint-{F}lour, 1995)}, volume 1690 of {\em Lecture Notes in Math.}, pages
+  1--121. Springer, Berlin, 1998.
+
+\bibitem{BarlowBass1999}
+M.~T. Barlow and R.~F. Bass.
+\newblock Brownian motion and harmonic analysis on {S}ierpinski carpets.
+\newblock {\em Canad. J. Math.}, 51(4):673--744, 1999.
+
+\bibitem{BBK2006}
+M.~T. Barlow, R.~F. Bass, and T.~Kumagai.
+\newblock Stability of parabolic {H}arnack inequalities on metric measure
+  spaces.
+\newblock {\em J. Math. Soc. Japan}, 58(2):485--519, 2006.
+
+\bibitem{BarlowGrigoryanKumagai2012}
+M.~T. Barlow, A.~Grigor'yan, and T.~Kumagai.
+\newblock On the equivalence of parabolic {H}arnack inequalities and heat
+  kernel estimates.
+\newblock {\em J. Math. Soc. Japan}, 64(4):1091--1146, 2012.
+
+\bibitem{BarlowPerkins1988}
+M.~T. Barlow and E.~A. Perkins.
+\newblock Brownian motion on the {S}ierpi\'nski gasket.
+\newblock {\em Probab. Theory Related Fields}, 79(4):543--623, 1988.
+
+\bibitem{BCO24}
+F.~Baudoin, H.~Chen, and C.~Ouyang.
+\newblock Moment estimates for the stochastic heat equation on
+  {Cartan--Hadamard} manifolds.
+\newblock {\em Journal of Mathematical Analysis and Applications}, 552(2):Paper
+  No. 129805, 2025.
+
+\bibitem{BaudoinChen2023}
+F.~Baudoin and L.~Chen.
+\newblock {Dirichlet} fractional {Gaussian} fields on the {Sierpinski} gasket
+  and their discrete graph approximations.
+\newblock {\em Stochastic Process. Appl.}, 162:593--616, 2023.
+
+\bibitem{Heisenberg_Stratonovich}
+F.~Baudoin, L.~Chen, C.-H. Huang, C.~Ouyang, S.~Tindel, and J.~Wang.
+\newblock Weighted {Besov} spaces on {Heisenberg} groups and applications to
+  the parabolic {Anderson} model.
+\newblock {\em arXiv preprint arXiv:2501.04593}, 2025.
+
+\bibitem{BCHOTW24}
+F.~Baudoin, L.~Chen, C.-H. Huang, C.~Ouyang, S.~Tindel, and J.~Wang.
+\newblock Parabolic {A}nderson model in bounded domains of recurrent metric
+  measure spaces.
+\newblock {\em Trans. Amer. Math. Soc.}, 379(3):1799--1851, 2026.
+
+\bibitem{BaudoinLacaux2022}
+F.~Baudoin and C.~Lacaux.
+\newblock Fractional {Gaussian} fields on the {Sierpi\'nski} gasket and related
+  fractals.
+\newblock {\em J. Anal. Math.}, 146(2):719--739, 2022.
+
+\bibitem{BOTW23}
+F.~Baudoin, C.~Ouyang, S.~Tindel, and J.~Wang.
+\newblock Parabolic {A}nderson model on {H}eisenberg groups: the {I}t\^o
+  setting.
+\newblock {\em J. Funct. Anal.}, 285(1):Paper No. 109920, 2023.
+
+\bibitem{BergerChongLacoin2023}
+Q.~Berger, C.~Chong, and H.~Lacoin.
+\newblock The stochastic heat equation with multiplicative {L\'evy} noise:
+  Existence, moments, and intermittency.
+\newblock {\em Commun. Math. Phys.}, 402(3):2215--2299, 2023.
+
+\bibitem{CarmonaMolchanov1994}
+R.~A. Carmona and S.~A. Molchanov.
+\newblock {\em Parabolic {A}nderson problem and intermittency}, volume 108 of
+  {\em Mem. Amer. Math. Soc.}
+\newblock American Mathematical Society, Providence, RI, 1994.
+\newblock no. 518.
+
+\bibitem{CNO26}
+H.~Chen, R.~Neel, and C.~Ouyang.
+\newblock Sharp {Riemannian} heat kernel estimates on the cut locus and the
+  parabolic {Anderson} model.
+\newblock arXiv:2603.26936, 2026.
+
+\bibitem{CO25}
+H.~Chen and C.~Ouyang.
+\newblock Global geometry within an {SPDE} well-posedness problem.
+\newblock {\em Probability Theory and Related Fields}, pages 1--36, 2025.
+
+\bibitem{ChenDalang2015}
+L.~Chen and R.~C. Dalang.
+\newblock Moments and growth indices for the nonlinear stochastic heat equation
+  with rough initial conditions.
+\newblock {\em Ann. Probab.}, 43(6):3006--3051, 2015.
+
+\bibitem{ChenHuang2019}
+L.~Chen and J.~Huang.
+\newblock Comparison principle for stochastic heat equation on
+  {$\mathbb{R}^d$}.
+\newblock {\em Ann. Probab.}, 47(2):989--1035, 2019.
+
+\bibitem{ChenOuyangVickery2025}
+L.~Chen, C.~Ouyang, and W.~Vickery.
+\newblock Parabolic {A}nderson model with colored noise on the torus.
+\newblock {\em Bernoulli}, 31(4):3060--3086, 2025.
+
+\bibitem{Ch15}
+X.~Chen.
+\newblock Precise intermittency for the parabolic {Anderson} equation with an
+  $(1+1)$-dimensional time--space white noise.
+\newblock {\em Annales de l'IHP Probabilit{\'e}s et statistiques},
+  51(4):1486--1499, 2015.
+
+\bibitem{Ch17}
+X.~Chen.
+\newblock {Moment asymptotics for parabolic Anderson equation with fractional
+  time-space noise: In Skorokhod regime}.
+\newblock {\em Annales de l'Institut Henri Poincar{\'e}, Probabilit{\'e}s et
+  Statistiques}, 53(2):819--841, 2017.
+
+\bibitem{ChenDeyaOuyangTindel2021}
+X.~Chen, A.~Deya, C.~Ouyang, and S.~Tindel.
+\newblock Moment estimates for some renormalized parabolic {Anderson} models.
+\newblock {\em Ann. Probab.}, 49(5):2599--2636, 2021.
+
+\bibitem{ChenHuSongXing2015}
+X.~Chen, Y.~Hu, J.~Song, and F.~Xing.
+\newblock Exponential asymptotics for time-space {H}amiltonians.
+\newblock {\em Ann. Inst. Henri Poincar\'e Probab. Stat.}, 51(4):1529--1561,
+  2015.
+
+\bibitem{Dalang1999}
+R.~C. Dalang.
+\newblock Extending the martingale measure stochastic integral with
+  applications to spatially homogeneous s.p.d.e.'s.
+\newblock {\em Electron. J. Probab.}, 4:no. 6, 29 pp., 1999.
+
+\bibitem{DasTsai2021}
+S.~Das and L.-C. Tsai.
+\newblock Fractional moments of the stochastic heat equation.
+\newblock {\em Ann. Inst. Henri Poincar\'e Probab. Stat.}, 57(2):778--799,
+  2021.
+
+\bibitem{FanSunYang2026}
+L.~W.-T. Fan, Z.~Sun, and J.~Y. Yang.
+\newblock Comparison principles for stochastic reaction-diffusion equations on
+  metric measure spaces.
+\newblock arXiv preprint arXiv:2610.07790, 2026.
+
+\bibitem{FoondunKhoshnevisan2009}
+M.~Foondun and D.~Khoshnevisan.
+\newblock Intermittence and nonlinear parabolic stochastic partial differential
+  equations.
+\newblock {\em Electron. J. Probab.}, 14:no. 21, 548--568, 2009.
+
+\bibitem{FOT2011}
+M.~Fukushima, Y.~Oshima, and M.~Takeda.
+\newblock {\em Dirichlet forms and symmetric {M}arkov processes}, volume~19 of
+  {\em De Gruyter Studies in Mathematics}.
+\newblock Walter de Gruyter \& Co., Berlin, second revised and extended
+  edition, 2011.
+
+\bibitem{Geng-Ouyang}
+X.~Geng and C.~Ouyang.
+\newblock Parabolic {Anderson} model in hyperbolic spaces and phase transition.
+\newblock arXiv:2507.05530, 2025.
+
+\bibitem{GWX_quenched}
+X.~Geng, S.~Wang, and W.~Xu.
+\newblock Parabolic {Anderson} model in the hyperbolic space. {Part II}:
+  Quenched asymptotics.
+\newblock arXiv:2506.20147, 2026.
+
+\bibitem{GengXu2025}
+X.~Geng and W.~Xu.
+\newblock Parabolic {A}nderson model in the hyperbolic space. {P}art {I}:
+  annealed asymptotics.
+\newblock arXiv preprint arXiv:2506.20146, 2025.
+
+\bibitem{GhosalLin2023}
+P.~Ghosal and Y.~Lin.
+\newblock Lyapunov exponents of the {SHE} under general initial data.
+\newblock {\em Ann. Inst. Henri Poincar\'e Probab. Stat.}, 59(1):476--502,
+  2023.
+
+\bibitem{GrigoryanHuLau2014}
+A.~Grigor'yan, J.~Hu, and K.-S. Lau.
+\newblock Heat kernels on metric measure spaces.
+\newblock In {\em Geometry and analysis of fractals}, volume~88 of {\em
+  Springer Proc. Math. Stat.}, pages 147--207. Springer, Heidelberg, 2014.
+
+\bibitem{GrigoryanTelcs2012}
+A.~Grigor'yan and A.~Telcs.
+\newblock Two-sided estimates of heat kernels on metric measure spaces.
+\newblock {\em Ann. Probab.}, 40(3):1212--1284, 2012.
+
+\bibitem{HamblyYang2018}
+B.~Hambly and W.~Yang.
+\newblock Existence and space-time regularity for stochastic heat equations on
+  p.c.f. fractals.
+\newblock {\em Electron. J. Probab.}, 23:Paper No. 22, 30 pp., 2018.
+
+\bibitem{HamblyYang2026}
+B.~Hambly and W.~Yang.
+\newblock Continuous random field solutions to parabolic {SPDEs} on {P.C.F.}
+  fractals.
+\newblock In D.~Crisan, I.~Chevyrev, T.~Cass, J.~Foster, C.~Litterer, and
+  C.~Salvi, editors, {\em Stochastic Analysis and Applications 2025}, pages
+  321--373. Springer, Cham, 2026.
+
+\bibitem{HHNT15}
+Y.~Hu, J.~Huang, D.~Nualart, and S.~Tindel.
+\newblock Stochastic heat equations with general multiplicative {G}aussian
+  noises: {H}\"older continuity and intermittency.
+\newblock {\em Electron. J. Probab.}, 20:no. 55, 50 pp., 2015.
+
+\bibitem{HuNualart2009}
+Y.~Hu and D.~Nualart.
+\newblock Stochastic heat equation driven by fractional noise and local time.
+\newblock {\em Probab. Theory Related Fields}, 143(1--2):285--328, 2009.
+
+\bibitem{HuNualartSong2011}
+Y.~Hu, D.~Nualart, and J.~Song.
+\newblock Feynman-{K}ac formula for heat equation driven by fractional white
+  noise.
+\newblock {\em Ann. Probab.}, 39(1):291--326, 2011.
+
+\bibitem{HuangLeNualart2017}
+J.~Huang, K.~L\^e, and D.~Nualart.
+\newblock Large time asymptotics for the parabolic {A}nderson model driven by
+  spatially correlated noise.
+\newblock {\em Ann. Inst. Henri Poincar\'e Probab. Stat.}, 53(3):1305--1340,
+  2017.
+
+\bibitem{Khoshnevisan2014}
+D.~Khoshnevisan.
+\newblock {\em Analysis of stochastic partial differential equations}, volume
+  119 of {\em CBMS Regional Conference Series in Mathematics}.
+\newblock American Mathematical Society, Providence, RI, 2014.
+
+\bibitem{Kigami2001}
+J.~Kigami.
+\newblock {\em Analysis on fractals}, volume 143 of {\em Cambridge Tracts in
+  Mathematics}.
+\newblock Cambridge University Press, Cambridge, 2001.
+
+\bibitem{KraetschmerUrusov2023}
+V.~Kr{\"a}tschmer and M.~Urusov.
+\newblock A {Kolmogorov--Chentsov} type theorem on general metric spaces with
+  applications to limit theorems for {B}anach-valued processes.
+\newblock {\em J. Theoret. Probab.}, 36(3):1454--1486, 2023.
+
+\bibitem{Matkowski1993}
+J.~Matkowski.
+\newblock Subadditive functions and a relaxation of the homogeneity condition
+  of seminorms.
+\newblock {\em Proc. Amer. Math. Soc.}, 117(4):991--1001, 1993.
+
+\bibitem{Nualart2006}
+D.~Nualart.
+\newblock {\em The {M}alliavin calculus and related topics}.
+\newblock Probability and its Applications. Springer-Verlag, Berlin, second
+  edition, 2006.
+
+\bibitem{TindelAarhus2026}
+S.~Tindel.
+\newblock Continuous and fractal parabolic {A}nderson models: From flat space
+  to geometric contexts.
+\newblock Aarhus Summer School Lecture notes, 2026.
+
+\bibitem{Walsh1986}
+J.~B. Walsh.
+\newblock An introduction to stochastic partial differential equations.
+\newblock In {\em \'Ecole d'\'et\'e de probabilit\'es de {S}aint-{F}lour,
+  {XIV}---1984}, volume 1180 of {\em Lecture Notes in Math.}, pages 265--439.
+  Springer, Berlin, 1986.
+
+\end{thebibliography}

@@ -1,0 +1,3 @@
+# The proof, manuscript, and dependency checks bind exact source bytes.
+* -text
+*.pdf binary
