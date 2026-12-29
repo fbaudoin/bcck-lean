@@ -81,6 +81,16 @@ source-hypothesis correspondence and its limitations.
 #check @BCCK.AmendedTheoremDWhite.main
 #print axioms BCCK.AmendedTheoremDWhite.main
 
+/-! ## D-constants -/
+#check @BCCK.StandingAssumption.theoremC_colored
+#print axioms BCCK.StandingAssumption.theoremC_colored
+#check @BCCK.StandingAssumption.theoremC_white
+#print axioms BCCK.StandingAssumption.theoremC_white
+#check @BCCK.StandingAssumption.theoremD_colored
+#print axioms BCCK.StandingAssumption.theoremD_colored
+#check @BCCK.StandingAssumption.theoremD_white
+#print axioms BCCK.StandingAssumption.theoremD_white
+
 /-! ## kernel -/
 #check @BCCK.WhiteNonnegativeKernel.kernel
 #print axioms BCCK.WhiteNonnegativeKernel.kernel

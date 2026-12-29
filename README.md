@@ -12,14 +12,16 @@ Lean formalization of the principal mathematical results of the 3 December 2026 
 
 The formalization targets the revised mild solution class with uniformly bounded second moments on each finite time window. It treats the admissible white and colored branches, including the fundamental random kernel and the canonical infinite Sierpiński gasket. The original arXiv v1 is archived under `references/`; it is not the exact formalization target.
 
-| Result | Main Lean declarations (namespace `BCCK`) |
-| --- | --- |
-| A: existence, uniqueness, positivity and moments | [`ColoredBoundedUniqueness.exists_unique_bounded`](lean-bcck/BCCK/ColoredBoundedUniqueness.lean), [`AmendedTheoremA`](lean-bcck/BCCK/AmendedTheoremA.lean), [finite-time moments](lean-bcck/BCCK/AmendedTheoremAMoments.lean) |
-| B: Hölder continuity | [`AmendedTheoremB`](lean-bcck/BCCK/AmendedTheoremB.lean) |
-| C: real-order Lyapunov exponents | [`AmendedTheoremC.exists_rate`](lean-bcck/BCCK/AmendedTheoremC.lean), [`SourceWhiteLyapunovRate.exists_rate`](lean-bcck/BCCK/SourceWhiteLyapunovRate.lean) |
-| D: quantitative intermittency | [`AmendedTheoremD.main`](lean-bcck/BCCK/AmendedTheoremD.lean), [`AmendedTheoremDWhite.main`](lean-bcck/BCCK/AmendedTheoremDWhite.lean) |
-| Fundamental solution and flow | [Paper flow interface](lean-bcck/BCCK/Paper/Flow.lean) |
-| Infinite gasket scaling | [`GasketCanonicalSolutionDilation`](lean-bcck/BCCK/GasketCanonicalSolutionDilation.lean), [`GasketCanonicalRateDilation`](lean-bcck/BCCK/GasketCanonicalRateDilation.lean) |
+The four main theorems are stated in [`BCCK.Paper.Statements`](lean-bcck/BCCK/Paper/Statements.lean) from one hypothesis `S : StandingAssumption X A V`, which is [Assumption 2.1](lean-bcck/BCCK/StandingAssumption.lean) of the paper. Each has a `_colored` part (`0 < α`) and a `_white` part (`α = 0`). The exponent λ_q(β) is a function of the standing data, α, β and q, and it is the logarithmic moment limit for every noise.
+
+| Result | Paper-level statement (namespace `BCCK.StandingAssumption`) | Underlying declarations (namespace `BCCK`) |
+| --- | --- | --- |
+| A: existence, uniqueness, positivity and moments | `theoremA_colored`, `theoremA_white` | [`ColoredBoundedUniqueness.exists_unique_bounded`](lean-bcck/BCCK/ColoredBoundedUniqueness.lean), [`AmendedTheoremA`](lean-bcck/BCCK/AmendedTheoremA.lean), [finite-time moments](lean-bcck/BCCK/AmendedTheoremAMoments.lean) |
+| B: Hölder continuity | `theoremB_colored`, `theoremB_white` | [`AmendedTheoremB`](lean-bcck/BCCK/AmendedTheoremB.lean) |
+| C: real-order Lyapunov exponents | `theoremC_colored`, `theoremC_white` | [`AmendedTheoremC.exists_rate`](lean-bcck/BCCK/AmendedTheoremC.lean), [`SourceWhiteLyapunovRate.exists_rate`](lean-bcck/BCCK/SourceWhiteLyapunovRate.lean), [`NoiseLaw.chaos_moment_eq`](lean-bcck/BCCK/NoiseLaw.lean) |
+| D: quantitative intermittency | `theoremD_colored`, `theoremD_white` | [`AmendedTheoremD.main`](lean-bcck/BCCK/AmendedTheoremD.lean), [`AmendedTheoremDWhite.main`](lean-bcck/BCCK/AmendedTheoremDWhite.lean) |
+| Fundamental solution and flow | | [Paper flow interface](lean-bcck/BCCK/Paper/Flow.lean) |
+| Infinite gasket scaling | | [`GasketCanonicalSolutionDilation`](lean-bcck/BCCK/GasketCanonicalSolutionDilation.lean), [`GasketCanonicalRateDilation`](lean-bcck/BCCK/GasketCanonicalRateDilation.lean) |
 
 The [current coverage inventory](docs/current-coverage.json) gives the 889 stable assertion IDs: 715 Lean dispositions, 150 documentary, 16 excluded simulation/figure assertions, eight superseded, and zero pending within the adopted revised scope. External cited results are explicitly documented; they are not all independently proved in Lean. The [full historical assertion ledger](notes/shared/bcck-assertions.json) and [correspondence audit](docs/formalization-audit.md) retain earlier source locators, proof bindings and provenance. A checked declaration name and axiom audit alone do not certify natural-language equivalence to a paper statement.
 

@@ -152,7 +152,7 @@ def heatSemigroup : SourceHeatKernelProperties.SemigroupData S.μ S.kernel :=
 omit [Nonempty X] [BorelSpace X] in
 theorem kernel_continuousOn :
     ContinuousOn (fun a : ℝ × (X × X) ↦ S.kernel a.1 a.2.1 a.2.2) {a | 0 < a.1} :=
-  S.p_continuous.congr (fun a ha ↦ PositiveTimeHeat.zeroExtend_of_pos S.p ha _ _)
+  S.p_continuous.congr (fun _ ha ↦ PositiveTimeHeat.zeroExtend_of_pos S.p ha _ _)
 
 omit [Nonempty X] [BorelSpace X] in
 theorem kernel_transition (t : ℝ≥0) (ht : 0 < t) (x : X) (E : Set X) (hE : MeasurableSet E) :

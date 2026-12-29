@@ -116,6 +116,19 @@
       ]
     },
     {
+      "id": "D-constants",
+      "label": null,
+      "assertion_ids": [
+        "BCCK-P019-01"
+      ],
+      "declarations": [
+        "BCCK.StandingAssumption.theoremC_colored",
+        "BCCK.StandingAssumption.theoremC_white",
+        "BCCK.StandingAssumption.theoremD_colored",
+        "BCCK.StandingAssumption.theoremD_white"
+      ]
+    },
+    {
       "id": "kernel",
       "label": "lem:regularized-flow",
       "assertion_ids": [

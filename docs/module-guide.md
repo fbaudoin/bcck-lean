@@ -7,6 +7,7 @@ modules or discard supporting proofs.
 
 | Thematic entry point | Material |
 | --- | --- |
+| [`BCCK.Paper.Statements`](../lean-bcck/BCCK/Paper/Statements.lean) | Theorems A–D from the bundled Assumption 2.1, with noise-independent Lyapunov exponents |
 | [`BCCK.Paper.Foundations`](../lean-bcck/BCCK/Paper/Foundations.lean) | Original form/semigroup and transition data; covariance and noise; structural wBE |
 | [`BCCK.Paper.MildSolutions`](../lean-bcck/BCCK/Paper/MildSolutions.lean) | Theorem A, chaos, moments, positivity and genuine stochastic integrability |
 | [`BCCK.Paper.Regularity`](../lean-bcck/BCCK/Paper/Regularity.lean) | Theorem B and caloric Hölder estimate |
