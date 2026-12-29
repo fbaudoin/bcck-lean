@@ -6,6 +6,8 @@ public import BCCK.AmendedTheoremAMoments
 public import BCCK.AmendedTheoremB
 public import BCCK.AmendedTheoremD
 public import BCCK.AmendedTheoremDWhite
+public import BCCK.SourceColoredUniformMildIncrements
+public import BCCK.SourceWhiteUniformMildIncrements
 
 /-! # Theorems A–D of the paper
 
@@ -135,6 +137,48 @@ theorem theoremB_colored [CompleteSpace X] {κ C : ℝ} (hκ : 0 < κ) (hκ1 : �
     hw β u₀ h₀ hb W basis u hu
 
 include hα hadm in
+/-- **Theorem B, moments of the increments, colored noise.** On `[a,b] × X` with `0 < a`, the
+`q`-th moments of the increments of `u` are bounded by `K(|t-s|^{θt q} + d(x,y)^{θx q})`. The
+constant is chosen before the noise and before the initial condition, of which only the bound
+`‖u₀‖_∞ ≤ N` is used. -/
+theorem increment_moments_colored {κ C : ℝ} (hκ : 0 < κ) (hC : 0 < C)
+    (hw : HeatSpatialSmoothing.WeakBakryEmery S.μ S.kernel κ S.dw C) (β : ℝ)
+    {a b : ℝ} (ha : 0 < a) (hab : a ≤ b) {θt θx : ℝ}
+    (hθt : 0 < θt) (hθt' : θt < ((1+2*α)*S.dw-S.dh)/(2*S.dw))
+    (hθx : 0 < θx) (hθx' : θx < min κ (((1+2*α)*S.dw-S.dh)/2))
+    {q : ℝ} (hq : 2 ≤ q) {N : ℝ} (hN : 0 ≤ N) :
+    ∃ K : ℝ, ∀ {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [P.IsComplete]
+      (W : IsonormalData.Data (S.ColoredSpace α) Ω P) {ι : Type*}
+      (basis : HilbertBasis ι ℝ (TemporalNoise.Space (S.ColoredSpace α)))
+      (u₀ : X → ℝ), Measurable u₀ → MemLp u₀ ∞ S.μ → lpNorm u₀ ∞ S.μ ≤ N →
+      ∀ u : S.ColoredSolution W basis u₀ β, BoundedSecondMoments P u.value →
+      ∀ s t : ℝ≥0, (s:ℝ) ∈ Icc a b → (t:ℝ) ∈ Icc a b → ∀ x y : X,
+        ∫ ω, |u.value ((t,x),ω) - u.value ((s,y),ω)| ^ q ∂P ≤
+          K * (|(t:ℝ)-(s:ℝ)| ^ (θt*q) + dist x y ^ (θx*q)) := by
+  have := S.secondCountable
+  have hr := (S.admissible_range hadm).1
+  have hD := (S.admissible_range hadm).2
+  have hp : 0 < 1 / (S.dw - 1) := one_div_pos.mpr (sub_pos.mpr S.one_lt_dw)
+  refine ⟨SourceColoredUniformMildIncrements.coefficient α (S.dh / S.dw) S.dw
+    (1 / (S.dw - 1)) S.cp S.Cp κ C β a b θt θx q N, ?_⟩
+  intro Ω _ P _ W ι basis u₀ h₀ hb hbN u hu s t hs ht x y
+  have h := (SourceColoredUniformMildIncrements.source_moment_le S.μ S.kernel S.heat
+    S.heatSemigroup (S.dh / S.dw) S.dw (1 / (S.dw - 1)) S.cp S.Cp
+    (div_pos S.dh_pos S.dw_pos).le S.dw_pos hp S.cp_pos S.Cp_pos S.kernel_lower S.kernel_upper
+    α hα hr hD κ C hκ hC hw β S.dh rfl a b ha hab θt θx hθt hθt' hθx hθx' q hq N hN).2
+    W basis u₀ h₀ hb hbN ((t:ℝ),x) ((s:ℝ),y) ht hs
+  have e (r : ℝ≥0) (hr₀ : 0 < (r:ℝ)) (z : X) : (fun ω ↦ u.value ((r,z),ω)) =ᵐ[P]
+      fun ω ↦ ColoredChaosConvolution.coefficient S.μ S.kernel S.heat (S.dh / S.dw) S.Cp
+        S.kernel_uniform α hα hr S.Cp_pos.le hD u₀ h₀ hb β W basis (((r:ℝ),ω),z) :=
+    (AmendedTheoremA.Colored.ae_eq_chaos S.μ S.kernel S.heat (S.dh / S.dw) S.Cp S.Cp_pos.le
+      S.kernel_uniform α hα hr hD u₀ h₀ hb β r hr₀ z W basis u hu).trans
+      (ColoredChaosConvolution.coefficient_ae S.μ S.kernel S.heat (S.dh / S.dw) S.Cp
+        S.kernel_uniform α hα hr S.Cp_pos.le hD u₀ h₀ hb β W basis r hr₀ z).symm
+  refine (integral_congr_ae ?_).trans_le h.2
+  filter_upwards [e t (ha.trans_le ht.1) x, e s (ha.trans_le hs.1) y] with ω h₁ h₂
+  exact congrArg₂ (fun c d : ℝ ↦ |c - d| ^ q) h₁ h₂
+
+include hα hadm in
 /-- Moments of mild solutions do not depend on the noise that drives them. -/
 theorem colored_moment_eq {Ω' : Type*} [MeasurableSpace Ω'] {P' : Measure Ω'} [P'.IsComplete]
     {β : ℝ} {u₀ : X → ℝ} (h₀ : Measurable u₀) (hb : MemLp u₀ ∞ S.μ)
@@ -243,6 +287,16 @@ abbrev WhiteSolution (W : IsonormalData.Data (Lp ℝ 2 S.μ) Ω P) {ι : Type*}
     (basis : HilbertBasis ι ℝ (WhiteNoiseSpace.Space S.μ)) (u₀ : X → ℝ) (β : ℝ) :=
   WhiteMildCompetitor.Solution S.μ S.kernel S.heat.measurable W basis u₀ β
 
+theorem white_time : HolderSourceExponents.time 0 S.dw S.dh = (S.dw-S.dh)/(2*S.dw) := by
+  unfold HolderSourceExponents.time
+  ring
+
+theorem white_space (κ : ℝ) :
+    HolderSourceExponents.space 0 S.dw S.dh κ = min κ ((S.dw-S.dh)/2) := by
+  unfold HolderSourceExponents.space
+  congr 1
+  ring
+
 variable (hrec : S.dh < S.dw)
 
 /-- The kernels of the Wiener chaos expansion of `u(t,x)`. -/
@@ -315,15 +369,51 @@ theorem theoremB_white [CompleteSpace X] {κ C : ℝ} (hκ : 0 < κ) (hκ1 : κ 
     S.cμ S.Cμ S.dh_pos S.dw_pos hrec S.cμ_pos S.volume_lower S.volume_upper S.kernel S.heat
     S.heatSemigroup (1 / (S.dw - 1)) S.cp S.Cp hq S.cp_pos S.Cp_pos S.kernel_lower
     S.kernel_upper κ C hκ hκ1 hC hw β u₀ h₀ hb W basis u
-  have e₁ : HolderSourceExponents.time 0 S.dw S.dh = (S.dw-S.dh)/(2*S.dw) := by
-    unfold HolderSourceExponents.time
-    ring
-  have e₂ : HolderSourceExponents.space 0 S.dw S.dh κ = min κ ((S.dw-S.dh)/2) := by
-    unfold HolderSourceExponents.space
-    congr 1
-    ring
-  rw [e₁, e₂] at h
+  rw [S.white_time, S.white_space] at h
   exact h
+
+include hrec in
+/-- **Theorem B, moments of the increments, white noise.** Same statement as
+`increment_moments_colored` at `α = 0`. -/
+theorem increment_moments_white {κ C : ℝ} (hκ : 0 < κ) (hC : 0 < C)
+    (hw : HeatSpatialSmoothing.WeakBakryEmery S.μ S.kernel κ S.dw C) (β : ℝ)
+    {a b : ℝ} (ha : 0 < a) (hab : a ≤ b) {θt θx : ℝ}
+    (hθt : 0 < θt) (hθt' : θt < (S.dw-S.dh)/(2*S.dw))
+    (hθx : 0 < θx) (hθx' : θx < min κ ((S.dw-S.dh)/2))
+    {q : ℝ} (hq : 2 ≤ q) {N : ℝ} (hN : 0 ≤ N) :
+    ∃ K : ℝ, ∀ {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [P.IsComplete]
+      (W : IsonormalData.Data (Lp ℝ 2 S.μ) Ω P) {ι : Type*}
+      (basis : HilbertBasis ι ℝ (WhiteNoiseSpace.Space S.μ))
+      (u₀ : X → ℝ), Measurable u₀ → MemLp u₀ ∞ S.μ → lpNorm u₀ ∞ S.μ ≤ N →
+      ∀ (u : S.WhiteSolution W basis u₀ β) (s t : ℝ≥0),
+        (s:ℝ) ∈ Icc a b → (t:ℝ) ∈ Icc a b → ∀ x y : X,
+        ∫ ω, |u.value ((t,x),ω) - u.value ((s,y),ω)| ^ q ∂P ≤
+          K * (|(t:ℝ)-(s:ℝ)| ^ (θt*q) + dist x y ^ (θx*q)) := by
+  have := S.secondCountable
+  have hr := S.ratio_lt_one hrec
+  have hp : 0 < 1 / (S.dw - 1) := one_div_pos.mpr (sub_pos.mpr S.one_lt_dw)
+  rw [← S.white_time] at hθt'
+  rw [← S.white_space] at hθx'
+  refine ⟨SourceWhiteUniformMildIncrements.coefficient (S.dh / S.dw) S.dw (1 / (S.dw - 1))
+    S.cp S.Cp κ C β a b θt θx q N, ?_⟩
+  intro Ω _ P _ W ι basis u₀ h₀ hb hbN u s t hs ht x y
+  have h := (SourceWhiteUniformMildIncrements.source_moment_le S.μ S.kernel S.heat
+    S.heatSemigroup (S.dh / S.dw) S.dw (1 / (S.dw - 1)) S.cp S.Cp
+    (div_pos S.dh_pos S.dw_pos).le hr S.dw_pos hp S.cp_pos S.Cp_pos S.kernel_lower
+    S.kernel_upper κ C hκ hC hw S.dh rfl β N hN a b ha hab θt θx hθt hθt' hθx hθx' q hq).2
+    W basis u₀ h₀ hb hbN ((t:ℝ),x) ((s:ℝ),y) ht hs
+  have e (r : ℝ≥0) (hr₀ : 0 < (r:ℝ)) (z : X) : (fun ω ↦ u.value ((r,z),ω)) =ᵐ[P]
+      fun ω ↦ WhiteChaosConvolution.coefficient S.μ S.kernel S.heat.measurable S.heat.nonneg
+        S.heat.mass S.heat.symmetric S.heat.chapman (S.dh / S.dw) S.Cp S.kernel_diagonal hr
+        S.Cp_pos.le β u₀ h₀ hb W basis (((r:ℝ),ω),z) :=
+    (AmendedTheoremA.White.ae_eq_chaos S.μ S.kernel S.heat (S.dh / S.dw) S.Cp
+      S.kernel_uniform hr S.Cp_pos.le β u₀ h₀ hb W basis r hr₀ z u).trans
+      (WhiteChaosJointField.field_ae S.μ S.kernel S.heat.measurable S.heat.nonneg S.heat.mass
+        S.heat.symmetric S.heat.chapman (S.dh / S.dw) S.Cp S.kernel_diagonal hr S.Cp_pos.le
+        β u₀ h₀ hb W basis r hr₀ z).symm
+  refine (integral_congr_ae ?_).trans_le h.2
+  filter_upwards [e t (ha.trans_le ht.1) x, e s (ha.trans_le hs.1) y] with ω h₁ h₂
+  exact congrArg₂ (fun c d : ℝ ↦ |c - d| ^ q) h₁ h₂
 
 include hrec in
 /-- Moments of mild solutions do not depend on the white noise that drives them. -/
