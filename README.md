@@ -1,30 +1,54 @@
 # BCCK Lean formalization
 
-This repository formalizes the 3 December 2026 revision of *Intermittency for the parabolic Anderson model on spaces with sub-Gaussian heat kernel estimates* by Fabrice Baudoin, Hongyi Chen, Li Chen, and Søren Kjærsgaard. The [repository manuscript](paper-revised/bcck-formalization-revision.tex) is a revision of the [October 2026 arXiv preprint](https://arxiv.org/abs/2610.20421v1). See the [revision note](paper-revised/README.md) for the changes.
+[![Verify formalization](https://github.com/fbaudoin/bcck-lean/actions/workflows/verify.yml/badge.svg)](https://github.com/fbaudoin/bcck-lean/actions/workflows/verify.yml)
 
-The [Lean entry point](lean-bcck/BCCK.lean) covers the in-scope mathematical results. The [assertion ledger](notes/shared/bcck-assertions.json) links the paper to Lean declarations and records cited premises and documentary dispositions. The simulation and figures are outside the formalization scope. The [correspondence audit](docs/formalization-audit.md) describes the scope and verification.
+Lean formalization of the principal mathematical results of the 3 December 2026 revision of *Intermittency for the parabolic Anderson model on spaces with sub-Gaussian heat kernel estimates* by Fabrice Baudoin, Hongyi Chen, Li Chen, and Søren Kjærsgaard.
+
+- [Formalized manuscript (PDF)](paper-revised/bcck-formalization-revision.pdf) · [LaTeX source](paper-revised/bcck-formalization-revision.tex) · [revision note](paper-revised/README.md)
+- [Original arXiv preprint](https://arxiv.org/abs/2610.20421v1) · [releases](https://github.com/fbaudoin/bcck-lean/releases)
+- [Paper entry point](lean-bcck/BCCK/Paper.lean) · [module guide](docs/module-guide.md) · [paper-level statement review](docs/paper-review.md)
+
+## Scope and theorem correspondence
+
+The formalization targets the revised mild solution class with uniformly bounded second moments on each finite time window. It treats the admissible white and colored branches, including the fundamental random kernel and the canonical infinite Sierpiński gasket. The original arXiv v1 is archived under `references/`; it is not the exact formalization target.
+
+| Result | Main Lean declarations (namespace `BCCK`) |
+| --- | --- |
+| A: existence, uniqueness, positivity and moments | [`ColoredBoundedUniqueness.exists_unique_bounded`](lean-bcck/BCCK/ColoredBoundedUniqueness.lean), [`AmendedTheoremA`](lean-bcck/BCCK/AmendedTheoremA.lean), [finite-time moments](lean-bcck/BCCK/AmendedTheoremAMoments.lean) |
+| B: Hölder continuity | [`AmendedTheoremB`](lean-bcck/BCCK/AmendedTheoremB.lean) |
+| C: real-order Lyapunov exponents | [`AmendedTheoremC.exists_rate`](lean-bcck/BCCK/AmendedTheoremC.lean), [`SourceWhiteLyapunovRate.exists_rate`](lean-bcck/BCCK/SourceWhiteLyapunovRate.lean) |
+| D: quantitative intermittency | [`AmendedTheoremD.main`](lean-bcck/BCCK/AmendedTheoremD.lean), [`AmendedTheoremDWhite.main`](lean-bcck/BCCK/AmendedTheoremDWhite.lean) |
+| Fundamental solution and flow | [Paper flow interface](lean-bcck/BCCK/Paper/Flow.lean) |
+| Infinite gasket scaling | [`GasketCanonicalSolutionDilation`](lean-bcck/BCCK/GasketCanonicalSolutionDilation.lean), [`GasketCanonicalRateDilation`](lean-bcck/BCCK/GasketCanonicalRateDilation.lean) |
+
+The [current coverage inventory](docs/current-coverage.json) gives the 889 stable assertion IDs: 715 Lean dispositions, 150 documentary, 16 excluded simulation/figure assertions, eight superseded, and zero pending within the adopted revised scope. External cited results are explicitly documented; they are not all independently proved in Lean. The [full historical assertion ledger](notes/shared/bcck-assertions.json) and [correspondence audit](docs/formalization-audit.md) retain earlier source locators, proof bindings and provenance. A checked declaration name and axiom audit alone do not certify natural-language equivalence to a paper statement.
 
 ## Build and verify
 
 Install [Elan](https://lean-lang.org/install/) and make `lake` available on your `PATH`. You also need Git, Bash, Python 3, a C compiler, and Internet access for the pinned dependencies. Lake uses Lean `v4.36.0-rc2`, Mathlib commit `079459b14868f2c41fe80848321a4f152c8739b3`, and the local [PAM sources](PAM-DEPENDENCIES.json). Keep `lean/` and `lean-bcck/` in the same checkout.
 
-From the repository root, run the same verification as GitHub Actions.
+From the repository root, run the same verification as GitHub Actions:
 
 ```sh
 bash lean-bcck/scripts/ci.sh
 ```
 
-This checks the release manifest, runs the verifier tests and strict source preflight, downloads the pinned Mathlib cache, builds the full Lean library, and audits recursive axiom dependencies. Reports are written under `build/lean-bcck/ci/`. A first build compiles the bundled PAM and BCCK code and may need about 20 GB of free disk space, including the toolchain and dependency cache.
+This checks the release manifest, verifier regression tests, exact source locators and current coverage projection; computes the paper import closure; downloads the pinned Mathlib cache; builds the full Lean library; checks recursive axiom dependencies (only `propext`, `Classical.choice` and `Quot.sound` are allowed for BCCK declarations); and emits the elaborated principal statements. Reports are written under `build/lean-bcck/ci/`. A first build may need about 20 GB of free disk space, including the toolchain and dependency cache.
 
-For a Lean build on its own, run the following from the repository root.
+For a Lean build and inspection of the principal statements alone:
 
 ```sh
 cd lean-bcck
 lake exe cache get
 lake build
+lake env lean BCCK/Paper.lean
 ```
 
-For the repository manuscript, run `latexmk -pdf -cd paper-revised/bcck-formalization-revision.tex` with a TeX Live installation.
+Developers can import `BCCK` for the entire released library, or `BCCK.Paper` for the paper-facing entry point. The [module guide](docs/module-guide.md) lists the thematic imports. For the manuscript, use `latexmk -pdf -cd paper-revised/bcck-formalization-revision.tex` with a TeX Live installation. The checked-in PDF was compiled directly from the pinned TeX, bibliography and figure; the CI manuscript job separately rebuilds them.
+
+## Releases and citation
+
+See the [release procedure](docs/release-checklist.md) for producing a verified draft with permanent evidence, the source commit and checksums, and for archival. Use the [citation metadata](CITATION.cff) when citing the formalization; cite the associated paper as well.
 
 ## License and attribution
 

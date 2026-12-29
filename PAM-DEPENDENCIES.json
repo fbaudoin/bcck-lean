@@ -1,8 +1,6 @@
 {
-  "bcck_snapshot_base": "1bcd3e6209116f067c6ecbc0ac5af080f3829451",
+  "schema": "bcck-pam-provenance/v2",
   "moment_growth_base": "3cc99baf9b347ebcef5d1da462251ec7bb9445aa",
-  "production_bcck_modules": 1697,
-  "scratch_lean_files": 220,
   "pam_modules": [
     "PAM.ArrivalClock",
     "PAM.BoundedExponential",
@@ -315,427 +313,6 @@
     "PAM.WienerWickCoefficient",
     "PAM.WienerWickExponential"
   ],
-  "actual_reached_production_pam_owners": [
-    "PAM.CommonTimeRefinement",
-    "PAM.CompletedTensorMap",
-    "PAM.CompletionConditionalExpectation",
-    "PAM.CompletionPastMeasurability",
-    "PAM.ContinuousElementaryIntegral",
-    "PAM.ContinuousHorizonPatch",
-    "PAM.ContinuousIntegralVersion",
-    "PAM.ContinuousMartingaleLimit",
-    "PAM.ContinuousNoise",
-    "PAM.ConvexMomentSecants",
-    "PAM.CoordinateNoiseIntegral",
-    "PAM.CountableNoiseHilbert",
-    "PAM.Covariance",
-    "PAM.DyadicPathExtension",
-    "PAM.ElementaryHorizon",
-    "PAM.ElementaryPredictableLp",
-    "PAM.ElementarySpatialField",
-    "PAM.ElementaryTensorDensity",
-    "PAM.ExponentialCylinderTotality",
-    "PAM.ExponentialJensenGap",
-    "PAM.FastIntegralApproximation",
-    "PAM.FiniteMomentExponent",
-    "PAM.FullPredictableIntegral",
-    "PAM.GasketFiniteCells",
-    "PAM.GasketHarmonicExtension",
-    "PAM.GasketResistanceRenormalization",
-    "PAM.GasketStageGeometry",
-    "PAM.GasketStageOscillation",
-    "PAM.GaussianAffineLaw",
-    "PAM.GaussianCopyLaw",
-    "PAM.GaussianFiniteLaw",
-    "PAM.GaussianGridLaw",
-    "PAM.GaussianL2Closure",
-    "PAM.GaussianMehler",
-    "PAM.GaussianMehlerLp",
-    "PAM.GaussianMultiaffine",
-    "PAM.GaussianProcessLaw",
-    "PAM.GaussianSpan",
-    "PAM.GaussianSquarefree",
-    "PAM.GaussianStein",
-    "PAM.GaussianTranslationDensity",
-    "PAM.GaussianWickExponential",
-    "PAM.GraphSpatialCovariance",
-    "PAM.HilbertStepEnergy",
-    "PAM.HilbertStepLp",
-    "PAM.HorizonAdapted",
-    "PAM.HorizonMartingale",
-    "PAM.HorizonStochasticIntegral",
-    "PAM.IndependenceCompletion",
-    "PAM.IntrinsicSimpleIntegral",
-    "PAM.IsometricCompletionTransport",
-    "PAM.JointlyMeasurableVersion",
-    "PAM.L2BochnerIntegral",
-    "PAM.L2Fubini",
-    "PAM.L2FubiniSectionMeasurability",
-    "PAM.L2Pairing",
-    "PAM.L2StochasticLimit",
-    "PAM.LocallyFiniteGraph",
-    "PAM.LogMomentConvexity",
-    "PAM.LpMomentComparison",
-    "PAM.MellinPowerIntegral",
-    "PAM.MomentUpperRate",
-    "PAM.OrderedWienerCausalCompatibility",
-    "PAM.OrderedWienerChronologicalDensity",
-    "PAM.OrderedWienerCoefficient",
-    "PAM.OrderedWienerCompatibility",
-    "PAM.OrderedWienerCompletion",
-    "PAM.OrderedWienerCreation",
-    "PAM.OrderedWienerDensity",
-    "PAM.OrderedWienerDensityTransfer",
-    "PAM.OrderedWienerDomainHilbert",
-    "PAM.OrderedWienerFirst",
-    "PAM.OrderedWienerFixedGrid",
-    "PAM.OrderedWienerFull",
-    "PAM.OrderedWienerFullOrthogonality",
-    "PAM.OrderedWienerIntegral",
-    "PAM.OrderedWienerIsonormal",
-    "PAM.OrderedWienerLinear",
-    "PAM.OrderedWienerMultiple",
-    "PAM.OrderedWienerPure",
-    "PAM.OrderedWienerRectangles",
-    "PAM.OrderedWienerRows",
-    "PAM.OrderedWienerScalarCompatibility",
-    "PAM.OrderedWienerSymmetric",
-    "PAM.OrderedWienerTensor",
-    "PAM.OrthogonalDamping",
-    "PAM.OrthogonalDampingSymmetry",
-    "PAM.OrthogonalHilbertSummability",
-    "PAM.OrthogonalL2Series",
-    "PAM.PositivePowerInverse",
-    "PAM.PositiveWeightComparison",
-    "PAM.PowerTestingOptimization",
-    "PAM.PredictableHilbertLp",
-    "PAM.PredictableLpDensity",
-    "PAM.PredictableRectangles",
-    "PAM.PredictableRestriction",
-    "PAM.PredictableStep",
-    "PAM.ProbabilityCompletion",
-    "PAM.ProductAverage",
-    "PAM.ScalarTensorLp",
-    "PAM.SelfAdjointSpectralMeasure",
-    "PAM.SimpleIntegralCompletion",
-    "PAM.SpatialCovarianceHilbert",
-    "PAM.SpatialNoiseFiltration",
-    "PAM.TensorCompletion",
-    "PAM.TensorLpIndicator",
-    "PAM.TensorLpProduct",
-    "PAM.TensorTimeChronological",
-    "PAM.TensorTimePermutation",
-    "PAM.TensorTimePower",
-    "PAM.TensorTimePowerSurjective",
-    "PAM.VolterraLaplace",
-    "PAM.VolterraPowerKernel",
-    "PAM.WickCylinderProjection",
-    "PAM.WickPolynomial",
-    "PAM.WickSeries",
-    "PAM.WienerAmbientHypercontractivity",
-    "PAM.WienerChaosCompleteness",
-    "PAM.WienerDamping",
-    "PAM.WienerDiagonalTensor",
-    "PAM.WienerExponentialPairing",
-    "PAM.WienerExponentialSeries",
-    "PAM.WienerWickCoefficient",
-    "PAM.WienerWickExponential"
-  ],
-  "direct_pam_imports": {
-    "PAM.CommonTimeRefinement": [
-      "lean-bcck/BCCK/FinitePredictableGrid.lean"
-    ],
-    "PAM.CompletedTensorMap": [
-      "lean-bcck/BCCK/WienerDivergenceRows.lean"
-    ],
-    "PAM.CompletionConditionalExpectation": [
-      "lean-bcck/BCCK/CompletedStrongMarkovTest.lean"
-    ],
-    "PAM.CompletionPastMeasurability": [
-      "lean-bcck/BCCK/RawIntervalJointVersion.lean",
-      "build/lean-bcck/phase62-original-chronological-restart/BCCK/RestartFutureNoise.lean"
-    ],
-    "PAM.ContinuousHorizonPatch": [
-      "lean-bcck/BCCK/LocallyContinuousPredictableIntegral.lean"
-    ],
-    "PAM.ContinuousIntegralVersion": [
-      "lean-bcck/BCCK/GivenPredictableIntegral.lean"
-    ],
-    "PAM.ContinuousMartingaleLimit": [
-      "lean-bcck/BCCK/ContinuousPredictableIntegral.lean"
-    ],
-    "PAM.ContinuousNoise": [
-      "lean-bcck/BCCK/ContinuousHilbertNoise.lean"
-    ],
-    "PAM.ContractiveEvolutionResolvent": [
-      "lean-bcck/BCCK/DependencyCheck.lean"
-    ],
-    "PAM.ConvexMomentSecants": [
-      "lean-bcck/BCCK/MomentRateConvexity.lean"
-    ],
-    "PAM.CountableNoiseHilbert": [
-      "lean-bcck/BCCK/IsonormalConstruction.lean"
-    ],
-    "PAM.ElementaryHorizon": [
-      "lean-bcck/BCCK/GivenGridIto.lean",
-      "lean-bcck/BCCK/RestartIntrinsicLag.lean",
-      "lean-bcck/BCCK/SpacetimeIntrinsicClock.lean",
-      "build/lean-bcck/phase62-original-chronological-restart/BCCK/RestartIntrinsicLag.lean",
-      "build/lean-bcck/phase62-original-chronological-restart/BCCK/RestartPastAtom.lean"
-    ],
-    "PAM.ExponentialJensenGap": [
-      "lean-bcck/BCCK/GasketWeightedMesh.lean"
-    ],
-    "PAM.GasketHarmonicExtension": [
-      "lean-bcck/BCCK/GasketCellEnergy.lean"
-    ],
-    "PAM.GasketResistanceRenormalization": [
-      "lean-bcck/BCCK/GasketFiniteTrace.lean"
-    ],
-    "PAM.GasketStageGeometry": [
-      "lean-bcck/BCCK/GasketSimulationMesh.lean"
-    ],
-    "PAM.GasketStageOscillation": [
-      "lean-bcck/BCCK/GasketResistanceBound.lean"
-    ],
-    "PAM.GaussianAffineLaw": [
-      "lean-bcck/BCCK/GaussianMomentIncrement.lean"
-    ],
-    "PAM.GaussianFiniteLaw": [
-      "lean-bcck/BCCK/GaussianCovarianceStein.lean"
-    ],
-    "PAM.GaussianGridLaw": [
-      "lean-bcck/BCCK/GivenGaussianSteps.lean"
-    ],
-    "PAM.GaussianL2Closure": [
-      "lean-bcck/BCCK/IsonormalConstruction.lean"
-    ],
-    "PAM.GaussianMehlerLp": [
-      "lean-bcck/BCCK/GaussianMehlerPositivity.lean",
-      "lean-bcck/BCCK/GaussianProductMix.lean"
-    ],
-    "PAM.GaussianMultiaffine": [
-      "lean-bcck/BCCK/GaussianFiniteBlockZero.lean"
-    ],
-    "PAM.GaussianProcessLaw": [
-      "lean-bcck/BCCK/IsonormalIsometryLaw.lean"
-    ],
-    "PAM.GaussianSquarefree": [
-      "lean-bcck/BCCK/GaussianFiniteCoordinates.lean"
-    ],
-    "PAM.GaussianStein": [
-      "lean-bcck/BCCK/FiniteGaussianStein.lean"
-    ],
-    "PAM.GaussianTranslationDensity": [
-      "lean-bcck/BCCK/FiniteGaussianStein.lean"
-    ],
-    "PAM.GraphSpatialCovariance": [
-      "lean-bcck/BCCK/HilbertNoisePresentation.lean"
-    ],
-    "PAM.HilbertStepEnergy": [
-      "lean-bcck/BCCK/GridBracketTimeIntegral.lean",
-      "lean-bcck/BCCK/PositiveTimeL2Equivalence.lean"
-    ],
-    "PAM.HorizonAdapted": [
-      "lean-bcck/BCCK/PredictableIntegralSupport.lean"
-    ],
-    "PAM.HorizonMartingale": [
-      "lean-bcck/BCCK/OriginalRestartCutoff.lean",
-      "build/lean-bcck/phase62-original-chronological-restart/BCCK/OriginalRestartCutoff.lean"
-    ],
-    "PAM.IndependenceCompletion": [
-      "lean-bcck/BCCK/CoarserKernelProfile.lean",
-      "lean-bcck/BCCK/CompletedBallExitTime.lean",
-      "lean-bcck/BCCK/TemporalNoise.lean"
-    ],
-    "PAM.IsometricCompletionTransport": [
-      "lean-bcck/BCCK/ElementaryTemporalIntegral.lean",
-      "lean-bcck/BCCK/SobolevCompletion.lean"
-    ],
-    "PAM.JointlyMeasurableVersion": [
-      "lean-bcck/BCCK/ContinuousIntegralLaws.lean"
-    ],
-    "PAM.L2BochnerIntegral": [
-      "lean-bcck/BCCK/BochnerL2Sections.lean",
-      "lean-bcck/BCCK/ScalarL2BochnerFubini.lean"
-    ],
-    "PAM.L2Fubini": [
-      "lean-bcck/BCCK/ProductL2Tensor.lean",
-      "lean-bcck/BCCK/VectorL2Fubini.lean"
-    ],
-    "PAM.L2FubiniSectionMeasurability": [
-      "lean-bcck/BCCK/GivenRandomizeSections.lean"
-    ],
-    "PAM.L2Pairing": [
-      "lean-bcck/BCCK/BoundedL2Sections.lean",
-      "lean-bcck/BCCK/BoundedRealL2Multiplier.lean",
-      "lean-bcck/BCCK/ClosedFormEvaluation.lean",
-      "lean-bcck/BCCK/ClosedFormHeatKernel.lean",
-      "lean-bcck/BCCK/CoarserHilbertSections.lean",
-      "lean-bcck/BCCK/DiscountedHeatObstacle.lean",
-      "lean-bcck/BCCK/FiniteBochnerPrimitiveNorm.lean",
-      "lean-bcck/BCCK/HeatRows.lean",
-      "lean-bcck/BCCK/L2BoundedMultiplier.lean",
-      "lean-bcck/BCCK/L2SetProjection.lean",
-      "lean-bcck/BCCK/NestedL2Representative.lean",
-      "lean-bcck/BCCK/SpectralInverseMultiplication.lean",
-      "build/lean-bcck/phase64-gasket-sde-fixed-point/BCCK/FiniteBochnerPrimitiveNorm.lean",
-      "build/lean-bcck/phase64-increment-constants/BCCK/PositiveFormEnergy.lean",
-      "build/lean-bcck/phase64-increment-constants/BCCK/PositivePartEnergyDerivative.lean"
-    ],
-    "PAM.LocallyFiniteGraph": [
-      "lean-bcck/BCCK/FiniteUniformizedDrift.lean"
-    ],
-    "PAM.LogMomentConvexity": [
-      "lean-bcck/BCCK/MomentRateConvexity.lean"
-    ],
-    "PAM.LpMomentComparison": [
-      "lean-bcck/BCCK/BracketMomentClosure.lean",
-      "lean-bcck/BCCK/ColoredChaosMomentRate.lean",
-      "lean-bcck/BCCK/FiniteGaussianMomentStep.lean",
-      "lean-bcck/BCCK/WhiteChaosMomentRate.lean"
-    ],
-    "PAM.MellinPowerIntegral": [
-      "lean-bcck/BCCK/HeatCovarianceIntegral.lean",
-      "lean-bcck/BCCK/HeatInverseSmoothing.lean",
-      "lean-bcck/BCCK/PowerConvolution.lean",
-      "lean-bcck/BCCK/RieszConvolution.lean"
-    ],
-    "PAM.MomentUpperRate": [
-      "lean-bcck/BCCK/ColoredChaosMomentRate.lean",
-      "lean-bcck/BCCK/WhiteChaosMomentRate.lean"
-    ],
-    "PAM.OrderedWienerCausalCompatibility": [
-      "lean-bcck/BCCK/GivenChronologicalCreation.lean",
-      "lean-bcck/BCCK/GivenChronologicalRows.lean"
-    ],
-    "PAM.OrderedWienerChronologicalDensity": [
-      "lean-bcck/BCCK/ChronologicalPreimage.lean"
-    ],
-    "PAM.OrderedWienerFullOrthogonality": [
-      "lean-bcck/BCCK/GivenWickAverage.lean"
-    ],
-    "PAM.OrderedWienerIsonormal": [
-      "lean-bcck/BCCK/HilbertWienerFirst.lean"
-    ],
-    "PAM.OrderedWienerPure": [
-      "lean-bcck/BCCK/PureTensorBinary.lean",
-      "lean-bcck/BCCK/TemporalWindowTensor.lean",
-      "lean-bcck/BCCK/TensorPowerAppend.lean"
-    ],
-    "PAM.OrderedWienerScalarCompatibility": [
-      "lean-bcck/BCCK/CovarianceTemporalZero.lean",
-      "lean-bcck/BCCK/FiniteCovarianceTensor.lean",
-      "lean-bcck/BCCK/FundamentalWhiteZero.lean"
-    ],
-    "PAM.OrderedWienerSymmetric": [
-      "lean-bcck/BCCK/HilbertSymmetrization.lean",
-      "lean-bcck/BCCK/HilbertTensorTransport.lean",
-      "lean-bcck/BCCK/SymmetricBinaryTapes.lean"
-    ],
-    "PAM.OrthogonalDampingSymmetry": [
-      "lean-bcck/BCCK/GaussianDampingMean.lean"
-    ],
-    "PAM.OrthogonalHilbertSummability": [
-      "lean-bcck/BCCK/ChronologicalDivergenceSeries.lean",
-      "lean-bcck/BCCK/GaussianGradientDomain.lean",
-      "lean-bcck/BCCK/WienerDivergenceSeries.lean"
-    ],
-    "PAM.OrthogonalL2Series": [
-      "lean-bcck/BCCK/ChronologicalDivergenceSeries.lean",
-      "lean-bcck/BCCK/WienerDivergenceSeries.lean"
-    ],
-    "PAM.PositivePowerInverse": [
-      "lean-bcck/BCCK/ResolventSpectralMeasure.lean"
-    ],
-    "PAM.PositiveWeightComparison": [
-      "lean-bcck/BCCK/PositiveAverageMoments.lean"
-    ],
-    "PAM.PowerTestingOptimization": [
-      "lean-bcck/BCCK/BallTestingOptimization.lean"
-    ],
-    "PAM.PredictableLpDensity": [
-      "lean-bcck/BCCK/LiteralPredictableDensity.lean"
-    ],
-    "PAM.PredictableRestriction": [
-      "lean-bcck/BCCK/AdaptedSkorohod.lean",
-      "lean-bcck/BCCK/LiteralPredictableHorizon.lean"
-    ],
-    "PAM.ProbabilityCompletion": [
-      "lean-bcck/BCCK/BallKilledLaw.lean",
-      "lean-bcck/BCCK/CompletedBallExitTime.lean",
-      "lean-bcck/BCCK/IsonormalConstruction.lean"
-    ],
-    "PAM.ProductAverage": [
-      "lean-bcck/BCCK/BochnerL2Sections.lean"
-    ],
-    "PAM.ScalarTensorLp": [
-      "lean-bcck/BCCK/WienerChaosGradient.lean"
-    ],
-    "PAM.SelfAdjointSpectralMeasure": [
-      "lean-bcck/BCCK/HeatResolventComplexification.lean"
-    ],
-    "PAM.SpatialNoiseFiltration": [
-      "lean-bcck/BCCK/IsonormalData.lean"
-    ],
-    "PAM.TensorCompletion": [
-      "lean-bcck/BCCK/GivenPredictableIntegral.lean",
-      "lean-bcck/BCCK/HilbertLpTransport.lean",
-      "lean-bcck/BCCK/HilbertWienerFirst.lean",
-      "lean-bcck/BCCK/TensorPowerAppend.lean",
-      "lean-bcck/BCCK/WienerChaosGradient.lean",
-      "lean-bcck/BCCK/WienerTailSymmetry.lean"
-    ],
-    "PAM.TensorLpIndicator": [
-      "lean-bcck/BCCK/PositiveTimeFieldRealization.lean"
-    ],
-    "PAM.TensorTimeChronological": [
-      "lean-bcck/BCCK/OriginalTemporalChronology.lean",
-      "lean-bcck/BCCK/WhiteTensorChronology.lean"
-    ],
-    "PAM.TensorTimePowerSurjective": [
-      "lean-bcck/BCCK/TemporalTensorRealization.lean"
-    ],
-    "PAM.VolterraPowerKernel": [
-      "lean-bcck/BCCK/HeatExponentialEnergy.lean"
-    ],
-    "PAM.WickCylinderProjection": [
-      "lean-bcck/BCCK/GivenWickAverage.lean"
-    ],
-    "PAM.WickPolynomial": [
-      "lean-bcck/BCCK/HalfPowerEnergySeries.lean",
-      "lean-bcck/BCCK/WickCoefficientAddition.lean",
-      "lean-bcck/BCCK/WickPolynomialDerivative.lean",
-      "lean-bcck/BCCK/WickPolynomialGrowth.lean"
-    ],
-    "PAM.WickSeries": [
-      "lean-bcck/BCCK/GivenWickMixedProduct.lean"
-    ],
-    "PAM.WienerAmbientHypercontractivity": [
-      "lean-bcck/BCCK/ChaosNelson.lean"
-    ],
-    "PAM.WienerChaosCompleteness": [
-      "lean-bcck/BCCK/GivenNoiseSigma.lean",
-      "lean-bcck/BCCK/HilbertWienerTransport.lean"
-    ],
-    "PAM.WienerDamping": [
-      "lean-bcck/BCCK/GivenSpectralCoupling.lean",
-      "lean-bcck/BCCK/WhiteChaosCoupling.lean",
-      "lean-bcck/BCCK/WienerVectorCompleteness.lean"
-    ],
-    "PAM.WienerDiagonalTensor": [
-      "lean-bcck/BCCK/BinaryTensorCoefficients.lean",
-      "lean-bcck/BCCK/DeterministicPolarization.lean",
-      "lean-bcck/BCCK/WienerChaosGradient.lean"
-    ],
-    "PAM.WienerExponentialSeries": [
-      "lean-bcck/BCCK/GivenWickSeries.lean"
-    ],
-    "PAM.WienerWickCoefficient": [
-      "lean-bcck/BCCK/GivenWickPolynomial.lean",
-      "lean-bcck/BCCK/WickCylinderGradient.lean"
-    ]
-  },
   "source_sha256": {
     "PAM.ArrivalClock": "b6ffcfb9f87d7a99b030cb62eb67a6e4718d1205017591b8fa7ad61ef016a2f9",
     "PAM.BoundedExponential": "66e9307763a7b11b0a7adba804a35eee9ff0a061a80f71fb529cba2c079564c7",
@@ -1047,5 +624,433 @@
     "PAM.WienerSquarefreeBridge": "6194e8dd57ccb4b680758a7837c85730987782216d5827e3d8863fe83d9c9bba",
     "PAM.WienerWickCoefficient": "20466a995b0f9a000a9840f11459855a67ebbbc8ca6dd18504887fa86705f58f",
     "PAM.WienerWickExponential": "cb101f9a6427dda71ba15c8b907ac4583659e2a177612ef89b60805fb2705114"
-  }
+  },
+  "historical_snapshot": {
+    "description": "Historical provenance from the pre-release handoff; counts and path names here describe that snapshot, not the current release.",
+    "bcck_snapshot_base": "1bcd3e6209116f067c6ecbc0ac5af080f3829451",
+    "production_bcck_modules": 1697,
+    "scratch_lean_files": 220,
+    "actual_reached_production_pam_owners": [
+      "PAM.CommonTimeRefinement",
+      "PAM.CompletedTensorMap",
+      "PAM.CompletionConditionalExpectation",
+      "PAM.CompletionPastMeasurability",
+      "PAM.ContinuousElementaryIntegral",
+      "PAM.ContinuousHorizonPatch",
+      "PAM.ContinuousIntegralVersion",
+      "PAM.ContinuousMartingaleLimit",
+      "PAM.ContinuousNoise",
+      "PAM.ConvexMomentSecants",
+      "PAM.CoordinateNoiseIntegral",
+      "PAM.CountableNoiseHilbert",
+      "PAM.Covariance",
+      "PAM.DyadicPathExtension",
+      "PAM.ElementaryHorizon",
+      "PAM.ElementaryPredictableLp",
+      "PAM.ElementarySpatialField",
+      "PAM.ElementaryTensorDensity",
+      "PAM.ExponentialCylinderTotality",
+      "PAM.ExponentialJensenGap",
+      "PAM.FastIntegralApproximation",
+      "PAM.FiniteMomentExponent",
+      "PAM.FullPredictableIntegral",
+      "PAM.GasketFiniteCells",
+      "PAM.GasketHarmonicExtension",
+      "PAM.GasketResistanceRenormalization",
+      "PAM.GasketStageGeometry",
+      "PAM.GasketStageOscillation",
+      "PAM.GaussianAffineLaw",
+      "PAM.GaussianCopyLaw",
+      "PAM.GaussianFiniteLaw",
+      "PAM.GaussianGridLaw",
+      "PAM.GaussianL2Closure",
+      "PAM.GaussianMehler",
+      "PAM.GaussianMehlerLp",
+      "PAM.GaussianMultiaffine",
+      "PAM.GaussianProcessLaw",
+      "PAM.GaussianSpan",
+      "PAM.GaussianSquarefree",
+      "PAM.GaussianStein",
+      "PAM.GaussianTranslationDensity",
+      "PAM.GaussianWickExponential",
+      "PAM.GraphSpatialCovariance",
+      "PAM.HilbertStepEnergy",
+      "PAM.HilbertStepLp",
+      "PAM.HorizonAdapted",
+      "PAM.HorizonMartingale",
+      "PAM.HorizonStochasticIntegral",
+      "PAM.IndependenceCompletion",
+      "PAM.IntrinsicSimpleIntegral",
+      "PAM.IsometricCompletionTransport",
+      "PAM.JointlyMeasurableVersion",
+      "PAM.L2BochnerIntegral",
+      "PAM.L2Fubini",
+      "PAM.L2FubiniSectionMeasurability",
+      "PAM.L2Pairing",
+      "PAM.L2StochasticLimit",
+      "PAM.LocallyFiniteGraph",
+      "PAM.LogMomentConvexity",
+      "PAM.LpMomentComparison",
+      "PAM.MellinPowerIntegral",
+      "PAM.MomentUpperRate",
+      "PAM.OrderedWienerCausalCompatibility",
+      "PAM.OrderedWienerChronologicalDensity",
+      "PAM.OrderedWienerCoefficient",
+      "PAM.OrderedWienerCompatibility",
+      "PAM.OrderedWienerCompletion",
+      "PAM.OrderedWienerCreation",
+      "PAM.OrderedWienerDensity",
+      "PAM.OrderedWienerDensityTransfer",
+      "PAM.OrderedWienerDomainHilbert",
+      "PAM.OrderedWienerFirst",
+      "PAM.OrderedWienerFixedGrid",
+      "PAM.OrderedWienerFull",
+      "PAM.OrderedWienerFullOrthogonality",
+      "PAM.OrderedWienerIntegral",
+      "PAM.OrderedWienerIsonormal",
+      "PAM.OrderedWienerLinear",
+      "PAM.OrderedWienerMultiple",
+      "PAM.OrderedWienerPure",
+      "PAM.OrderedWienerRectangles",
+      "PAM.OrderedWienerRows",
+      "PAM.OrderedWienerScalarCompatibility",
+      "PAM.OrderedWienerSymmetric",
+      "PAM.OrderedWienerTensor",
+      "PAM.OrthogonalDamping",
+      "PAM.OrthogonalDampingSymmetry",
+      "PAM.OrthogonalHilbertSummability",
+      "PAM.OrthogonalL2Series",
+      "PAM.PositivePowerInverse",
+      "PAM.PositiveWeightComparison",
+      "PAM.PowerTestingOptimization",
+      "PAM.PredictableHilbertLp",
+      "PAM.PredictableLpDensity",
+      "PAM.PredictableRectangles",
+      "PAM.PredictableRestriction",
+      "PAM.PredictableStep",
+      "PAM.ProbabilityCompletion",
+      "PAM.ProductAverage",
+      "PAM.ScalarTensorLp",
+      "PAM.SelfAdjointSpectralMeasure",
+      "PAM.SimpleIntegralCompletion",
+      "PAM.SpatialCovarianceHilbert",
+      "PAM.SpatialNoiseFiltration",
+      "PAM.TensorCompletion",
+      "PAM.TensorLpIndicator",
+      "PAM.TensorLpProduct",
+      "PAM.TensorTimeChronological",
+      "PAM.TensorTimePermutation",
+      "PAM.TensorTimePower",
+      "PAM.TensorTimePowerSurjective",
+      "PAM.VolterraLaplace",
+      "PAM.VolterraPowerKernel",
+      "PAM.WickCylinderProjection",
+      "PAM.WickPolynomial",
+      "PAM.WickSeries",
+      "PAM.WienerAmbientHypercontractivity",
+      "PAM.WienerChaosCompleteness",
+      "PAM.WienerDamping",
+      "PAM.WienerDiagonalTensor",
+      "PAM.WienerExponentialPairing",
+      "PAM.WienerExponentialSeries",
+      "PAM.WienerWickCoefficient",
+      "PAM.WienerWickExponential"
+    ],
+    "direct_pam_imports": {
+      "PAM.CommonTimeRefinement": [
+        "lean-bcck/BCCK/FinitePredictableGrid.lean"
+      ],
+      "PAM.CompletedTensorMap": [
+        "lean-bcck/BCCK/WienerDivergenceRows.lean"
+      ],
+      "PAM.CompletionConditionalExpectation": [
+        "lean-bcck/BCCK/CompletedStrongMarkovTest.lean"
+      ],
+      "PAM.CompletionPastMeasurability": [
+        "lean-bcck/BCCK/RawIntervalJointVersion.lean",
+        "build/lean-bcck/phase62-original-chronological-restart/BCCK/RestartFutureNoise.lean"
+      ],
+      "PAM.ContinuousHorizonPatch": [
+        "lean-bcck/BCCK/LocallyContinuousPredictableIntegral.lean"
+      ],
+      "PAM.ContinuousIntegralVersion": [
+        "lean-bcck/BCCK/GivenPredictableIntegral.lean"
+      ],
+      "PAM.ContinuousMartingaleLimit": [
+        "lean-bcck/BCCK/ContinuousPredictableIntegral.lean"
+      ],
+      "PAM.ContinuousNoise": [
+        "lean-bcck/BCCK/ContinuousHilbertNoise.lean"
+      ],
+      "PAM.ContractiveEvolutionResolvent": [
+        "lean-bcck/BCCK/DependencyCheck.lean"
+      ],
+      "PAM.ConvexMomentSecants": [
+        "lean-bcck/BCCK/MomentRateConvexity.lean"
+      ],
+      "PAM.CountableNoiseHilbert": [
+        "lean-bcck/BCCK/IsonormalConstruction.lean"
+      ],
+      "PAM.ElementaryHorizon": [
+        "lean-bcck/BCCK/GivenGridIto.lean",
+        "lean-bcck/BCCK/RestartIntrinsicLag.lean",
+        "lean-bcck/BCCK/SpacetimeIntrinsicClock.lean",
+        "build/lean-bcck/phase62-original-chronological-restart/BCCK/RestartIntrinsicLag.lean",
+        "build/lean-bcck/phase62-original-chronological-restart/BCCK/RestartPastAtom.lean"
+      ],
+      "PAM.ExponentialJensenGap": [
+        "lean-bcck/BCCK/GasketWeightedMesh.lean"
+      ],
+      "PAM.GasketHarmonicExtension": [
+        "lean-bcck/BCCK/GasketCellEnergy.lean"
+      ],
+      "PAM.GasketResistanceRenormalization": [
+        "lean-bcck/BCCK/GasketFiniteTrace.lean"
+      ],
+      "PAM.GasketStageGeometry": [
+        "lean-bcck/BCCK/GasketSimulationMesh.lean"
+      ],
+      "PAM.GasketStageOscillation": [
+        "lean-bcck/BCCK/GasketResistanceBound.lean"
+      ],
+      "PAM.GaussianAffineLaw": [
+        "lean-bcck/BCCK/GaussianMomentIncrement.lean"
+      ],
+      "PAM.GaussianFiniteLaw": [
+        "lean-bcck/BCCK/GaussianCovarianceStein.lean"
+      ],
+      "PAM.GaussianGridLaw": [
+        "lean-bcck/BCCK/GivenGaussianSteps.lean"
+      ],
+      "PAM.GaussianL2Closure": [
+        "lean-bcck/BCCK/IsonormalConstruction.lean"
+      ],
+      "PAM.GaussianMehlerLp": [
+        "lean-bcck/BCCK/GaussianMehlerPositivity.lean",
+        "lean-bcck/BCCK/GaussianProductMix.lean"
+      ],
+      "PAM.GaussianMultiaffine": [
+        "lean-bcck/BCCK/GaussianFiniteBlockZero.lean"
+      ],
+      "PAM.GaussianProcessLaw": [
+        "lean-bcck/BCCK/IsonormalIsometryLaw.lean"
+      ],
+      "PAM.GaussianSquarefree": [
+        "lean-bcck/BCCK/GaussianFiniteCoordinates.lean"
+      ],
+      "PAM.GaussianStein": [
+        "lean-bcck/BCCK/FiniteGaussianStein.lean"
+      ],
+      "PAM.GaussianTranslationDensity": [
+        "lean-bcck/BCCK/FiniteGaussianStein.lean"
+      ],
+      "PAM.GraphSpatialCovariance": [
+        "lean-bcck/BCCK/HilbertNoisePresentation.lean"
+      ],
+      "PAM.HilbertStepEnergy": [
+        "lean-bcck/BCCK/GridBracketTimeIntegral.lean",
+        "lean-bcck/BCCK/PositiveTimeL2Equivalence.lean"
+      ],
+      "PAM.HorizonAdapted": [
+        "lean-bcck/BCCK/PredictableIntegralSupport.lean"
+      ],
+      "PAM.HorizonMartingale": [
+        "lean-bcck/BCCK/OriginalRestartCutoff.lean",
+        "build/lean-bcck/phase62-original-chronological-restart/BCCK/OriginalRestartCutoff.lean"
+      ],
+      "PAM.IndependenceCompletion": [
+        "lean-bcck/BCCK/CoarserKernelProfile.lean",
+        "lean-bcck/BCCK/CompletedBallExitTime.lean",
+        "lean-bcck/BCCK/TemporalNoise.lean"
+      ],
+      "PAM.IsometricCompletionTransport": [
+        "lean-bcck/BCCK/ElementaryTemporalIntegral.lean",
+        "lean-bcck/BCCK/SobolevCompletion.lean"
+      ],
+      "PAM.JointlyMeasurableVersion": [
+        "lean-bcck/BCCK/ContinuousIntegralLaws.lean"
+      ],
+      "PAM.L2BochnerIntegral": [
+        "lean-bcck/BCCK/BochnerL2Sections.lean",
+        "lean-bcck/BCCK/ScalarL2BochnerFubini.lean"
+      ],
+      "PAM.L2Fubini": [
+        "lean-bcck/BCCK/ProductL2Tensor.lean",
+        "lean-bcck/BCCK/VectorL2Fubini.lean"
+      ],
+      "PAM.L2FubiniSectionMeasurability": [
+        "lean-bcck/BCCK/GivenRandomizeSections.lean"
+      ],
+      "PAM.L2Pairing": [
+        "lean-bcck/BCCK/BoundedL2Sections.lean",
+        "lean-bcck/BCCK/BoundedRealL2Multiplier.lean",
+        "lean-bcck/BCCK/ClosedFormEvaluation.lean",
+        "lean-bcck/BCCK/ClosedFormHeatKernel.lean",
+        "lean-bcck/BCCK/CoarserHilbertSections.lean",
+        "lean-bcck/BCCK/DiscountedHeatObstacle.lean",
+        "lean-bcck/BCCK/FiniteBochnerPrimitiveNorm.lean",
+        "lean-bcck/BCCK/HeatRows.lean",
+        "lean-bcck/BCCK/L2BoundedMultiplier.lean",
+        "lean-bcck/BCCK/L2SetProjection.lean",
+        "lean-bcck/BCCK/NestedL2Representative.lean",
+        "lean-bcck/BCCK/SpectralInverseMultiplication.lean",
+        "build/lean-bcck/phase64-gasket-sde-fixed-point/BCCK/FiniteBochnerPrimitiveNorm.lean",
+        "build/lean-bcck/phase64-increment-constants/BCCK/PositiveFormEnergy.lean",
+        "build/lean-bcck/phase64-increment-constants/BCCK/PositivePartEnergyDerivative.lean"
+      ],
+      "PAM.LocallyFiniteGraph": [
+        "lean-bcck/BCCK/FiniteUniformizedDrift.lean"
+      ],
+      "PAM.LogMomentConvexity": [
+        "lean-bcck/BCCK/MomentRateConvexity.lean"
+      ],
+      "PAM.LpMomentComparison": [
+        "lean-bcck/BCCK/BracketMomentClosure.lean",
+        "lean-bcck/BCCK/ColoredChaosMomentRate.lean",
+        "lean-bcck/BCCK/FiniteGaussianMomentStep.lean",
+        "lean-bcck/BCCK/WhiteChaosMomentRate.lean"
+      ],
+      "PAM.MellinPowerIntegral": [
+        "lean-bcck/BCCK/HeatCovarianceIntegral.lean",
+        "lean-bcck/BCCK/HeatInverseSmoothing.lean",
+        "lean-bcck/BCCK/PowerConvolution.lean",
+        "lean-bcck/BCCK/RieszConvolution.lean"
+      ],
+      "PAM.MomentUpperRate": [
+        "lean-bcck/BCCK/ColoredChaosMomentRate.lean",
+        "lean-bcck/BCCK/WhiteChaosMomentRate.lean"
+      ],
+      "PAM.OrderedWienerCausalCompatibility": [
+        "lean-bcck/BCCK/GivenChronologicalCreation.lean",
+        "lean-bcck/BCCK/GivenChronologicalRows.lean"
+      ],
+      "PAM.OrderedWienerChronologicalDensity": [
+        "lean-bcck/BCCK/ChronologicalPreimage.lean"
+      ],
+      "PAM.OrderedWienerFullOrthogonality": [
+        "lean-bcck/BCCK/GivenWickAverage.lean"
+      ],
+      "PAM.OrderedWienerIsonormal": [
+        "lean-bcck/BCCK/HilbertWienerFirst.lean"
+      ],
+      "PAM.OrderedWienerPure": [
+        "lean-bcck/BCCK/PureTensorBinary.lean",
+        "lean-bcck/BCCK/TemporalWindowTensor.lean",
+        "lean-bcck/BCCK/TensorPowerAppend.lean"
+      ],
+      "PAM.OrderedWienerScalarCompatibility": [
+        "lean-bcck/BCCK/CovarianceTemporalZero.lean",
+        "lean-bcck/BCCK/FiniteCovarianceTensor.lean",
+        "lean-bcck/BCCK/FundamentalWhiteZero.lean"
+      ],
+      "PAM.OrderedWienerSymmetric": [
+        "lean-bcck/BCCK/HilbertSymmetrization.lean",
+        "lean-bcck/BCCK/HilbertTensorTransport.lean",
+        "lean-bcck/BCCK/SymmetricBinaryTapes.lean"
+      ],
+      "PAM.OrthogonalDampingSymmetry": [
+        "lean-bcck/BCCK/GaussianDampingMean.lean"
+      ],
+      "PAM.OrthogonalHilbertSummability": [
+        "lean-bcck/BCCK/ChronologicalDivergenceSeries.lean",
+        "lean-bcck/BCCK/GaussianGradientDomain.lean",
+        "lean-bcck/BCCK/WienerDivergenceSeries.lean"
+      ],
+      "PAM.OrthogonalL2Series": [
+        "lean-bcck/BCCK/ChronologicalDivergenceSeries.lean",
+        "lean-bcck/BCCK/WienerDivergenceSeries.lean"
+      ],
+      "PAM.PositivePowerInverse": [
+        "lean-bcck/BCCK/ResolventSpectralMeasure.lean"
+      ],
+      "PAM.PositiveWeightComparison": [
+        "lean-bcck/BCCK/PositiveAverageMoments.lean"
+      ],
+      "PAM.PowerTestingOptimization": [
+        "lean-bcck/BCCK/BallTestingOptimization.lean"
+      ],
+      "PAM.PredictableLpDensity": [
+        "lean-bcck/BCCK/LiteralPredictableDensity.lean"
+      ],
+      "PAM.PredictableRestriction": [
+        "lean-bcck/BCCK/AdaptedSkorohod.lean",
+        "lean-bcck/BCCK/LiteralPredictableHorizon.lean"
+      ],
+      "PAM.ProbabilityCompletion": [
+        "lean-bcck/BCCK/BallKilledLaw.lean",
+        "lean-bcck/BCCK/CompletedBallExitTime.lean",
+        "lean-bcck/BCCK/IsonormalConstruction.lean"
+      ],
+      "PAM.ProductAverage": [
+        "lean-bcck/BCCK/BochnerL2Sections.lean"
+      ],
+      "PAM.ScalarTensorLp": [
+        "lean-bcck/BCCK/WienerChaosGradient.lean"
+      ],
+      "PAM.SelfAdjointSpectralMeasure": [
+        "lean-bcck/BCCK/HeatResolventComplexification.lean"
+      ],
+      "PAM.SpatialNoiseFiltration": [
+        "lean-bcck/BCCK/IsonormalData.lean"
+      ],
+      "PAM.TensorCompletion": [
+        "lean-bcck/BCCK/GivenPredictableIntegral.lean",
+        "lean-bcck/BCCK/HilbertLpTransport.lean",
+        "lean-bcck/BCCK/HilbertWienerFirst.lean",
+        "lean-bcck/BCCK/TensorPowerAppend.lean",
+        "lean-bcck/BCCK/WienerChaosGradient.lean",
+        "lean-bcck/BCCK/WienerTailSymmetry.lean"
+      ],
+      "PAM.TensorLpIndicator": [
+        "lean-bcck/BCCK/PositiveTimeFieldRealization.lean"
+      ],
+      "PAM.TensorTimeChronological": [
+        "lean-bcck/BCCK/OriginalTemporalChronology.lean",
+        "lean-bcck/BCCK/WhiteTensorChronology.lean"
+      ],
+      "PAM.TensorTimePowerSurjective": [
+        "lean-bcck/BCCK/TemporalTensorRealization.lean"
+      ],
+      "PAM.VolterraPowerKernel": [
+        "lean-bcck/BCCK/HeatExponentialEnergy.lean"
+      ],
+      "PAM.WickCylinderProjection": [
+        "lean-bcck/BCCK/GivenWickAverage.lean"
+      ],
+      "PAM.WickPolynomial": [
+        "lean-bcck/BCCK/HalfPowerEnergySeries.lean",
+        "lean-bcck/BCCK/WickCoefficientAddition.lean",
+        "lean-bcck/BCCK/WickPolynomialDerivative.lean",
+        "lean-bcck/BCCK/WickPolynomialGrowth.lean"
+      ],
+      "PAM.WickSeries": [
+        "lean-bcck/BCCK/GivenWickMixedProduct.lean"
+      ],
+      "PAM.WienerAmbientHypercontractivity": [
+        "lean-bcck/BCCK/ChaosNelson.lean"
+      ],
+      "PAM.WienerChaosCompleteness": [
+        "lean-bcck/BCCK/GivenNoiseSigma.lean",
+        "lean-bcck/BCCK/HilbertWienerTransport.lean"
+      ],
+      "PAM.WienerDamping": [
+        "lean-bcck/BCCK/GivenSpectralCoupling.lean",
+        "lean-bcck/BCCK/WhiteChaosCoupling.lean",
+        "lean-bcck/BCCK/WienerVectorCompleteness.lean"
+      ],
+      "PAM.WienerDiagonalTensor": [
+        "lean-bcck/BCCK/BinaryTensorCoefficients.lean",
+        "lean-bcck/BCCK/DeterministicPolarization.lean",
+        "lean-bcck/BCCK/WienerChaosGradient.lean"
+      ],
+      "PAM.WienerExponentialSeries": [
+        "lean-bcck/BCCK/GivenWickSeries.lean"
+      ],
+      "PAM.WienerWickCoefficient": [
+        "lean-bcck/BCCK/GivenWickPolynomial.lean",
+        "lean-bcck/BCCK/WickCylinderGradient.lean"
+      ]
+    }
+  },
+  "current_inventory": "Run lean-bcck/scripts/paper_inventory.py to emit the current BCCK/PAM import closure and source inventory."
 }

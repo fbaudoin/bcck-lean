@@ -1,0 +1,209 @@
+{
+  "schema": "bcck-paper-endpoints/v1",
+  "groups": [
+    {
+      "id": "A-existence",
+      "label": "thm:main-existence",
+      "assertion_ids": [
+        "BCCK-P013-01"
+      ],
+      "declarations": [
+        "BCCK.ColoredBoundedUniqueness.exists_unique_bounded",
+        "BCCK.AmendedTheoremA.White.exists_unique_amended"
+      ]
+    },
+    {
+      "id": "A-chaos",
+      "label": "thm:main-existence",
+      "assertion_ids": [
+        "BCCK-P013-02"
+      ],
+      "declarations": [
+        "BCCK.AmendedTheoremA.Colored.ae_eq_chaos",
+        "BCCK.AmendedTheoremA.White.ae_eq_chaos",
+        "BCCK.ColoredSourceChaosSum.hasSum_value",
+        "BCCK.WhiteSourceChaosSum.hasSum_value"
+      ]
+    },
+    {
+      "id": "A-moments",
+      "label": "thm:main-existence",
+      "assertion_ids": [
+        "BCCK-P013-03"
+      ],
+      "declarations": [
+        "BCCK.AmendedTheoremAMoments.colored_finite_time_moments",
+        "BCCK.WhiteChaosMomentRate.finite_time_moments"
+      ]
+    },
+    {
+      "id": "A-positivity",
+      "label": "thm:main-existence",
+      "assertion_ids": [
+        "BCCK-P013-04",
+        "BCCK-P013-05"
+      ],
+      "declarations": [
+        "BCCK.AmendedTheoremA.Colored.ae_nonneg",
+        "BCCK.AmendedTheoremA.White.ae_nonneg",
+        "BCCK.AmendedTheoremA.Colored.ae_pos",
+        "BCCK.AmendedTheoremA.White.ae_pos"
+      ]
+    },
+    {
+      "id": "mild-integrability",
+      "label": "rem:moment-class",
+      "assertion_ids": [
+        "BCCK-P077R-02"
+      ],
+      "declarations": [
+        "BCCK.RevisedMildMomentClass.Colored.term",
+        "BCCK.RevisedMildMomentClass.Colored.terminal_sq_bound",
+        "BCCK.RevisedMildMomentClass.White.term",
+        "BCCK.RevisedMildMomentClass.White.terminal_sq_bound"
+      ]
+    },
+    {
+      "id": "B",
+      "label": "thm:main-holder",
+      "assertion_ids": [
+        "BCCK-P015-02",
+        "BCCK-P015-03",
+        "BCCK-P015-04"
+      ],
+      "declarations": [
+        "BCCK.AmendedTheoremB.Colored.holder_modification",
+        "BCCK.AmendedTheoremB.White.holder_modification"
+      ]
+    },
+    {
+      "id": "structural-wBE",
+      "label": null,
+      "assertion_ids": [
+        "BCCK-P016-01"
+      ],
+      "declarations": [
+        "BCCK.SourceStandingHeatHarnackApplication.source"
+      ]
+    },
+    {
+      "id": "C",
+      "label": "thm:main-lyapunov",
+      "assertion_ids": [
+        "BCCK-P017-01",
+        "BCCK-P017-02",
+        "BCCK-P017-03",
+        "BCCK-P017-04"
+      ],
+      "declarations": [
+        "BCCK.AmendedTheoremC.exists_rate",
+        "BCCK.SourceWhiteLyapunovRate.exists_rate"
+      ]
+    },
+    {
+      "id": "D",
+      "label": "thm:main-moments",
+      "assertion_ids": [
+        "BCCK-P020-01",
+        "BCCK-P020-02",
+        "BCCK-P020-03",
+        "BCCK-P020-04",
+        "BCCK-P020-05"
+      ],
+      "declarations": [
+        "BCCK.AmendedTheoremD.main",
+        "BCCK.AmendedTheoremDWhite.main"
+      ]
+    },
+    {
+      "id": "kernel",
+      "label": "lem:regularized-flow",
+      "assertion_ids": [
+        "BCCK-P147-01",
+        "BCCK-P147-02",
+        "BCCK-P147-03",
+        "BCCK-P147-04",
+        "BCCK-P147-05",
+        "BCCK-P147-06"
+      ],
+      "declarations": [
+        "BCCK.WhiteNonnegativeKernel.kernel",
+        "BCCK.ColoredNonnegativeKernel.kernel",
+        "BCCK.WhiteNonnegativeKernel.measurable_kernel",
+        "BCCK.ColoredNonnegativeKernel.measurable_kernel",
+        "BCCK.WhiteRawIntervalVersion.exists_kernel",
+        "BCCK.ColoredRawIntervalVersion.exists_kernel",
+        "BCCK.WhiteKernelRepresentation.representation",
+        "BCCK.ColoredKernelRepresentation.representation",
+        "BCCK.NonnegativeKernelOperator.apply",
+        "BCCK.WhiteJointKernelFlow.mean_profile",
+        "BCCK.ColoredJointKernelFlow.mean_profile"
+      ]
+    },
+    {
+      "id": "kernel-laws",
+      "label": "lem:regularized-flow",
+      "assertion_ids": [
+        "BCCK-P147-07",
+        "BCCK-P147-08",
+        "BCCK-P147-09",
+        "BCCK-P147-10",
+        "BCCK-P147-11",
+        "BCCK-P147-12",
+        "BCCK-P147-13",
+        "BCCK-P147-14"
+      ],
+      "declarations": [
+        "BCCK.WhitePositiveKernelLaws.independent",
+        "BCCK.ColoredPositiveKernelLaws.independent",
+        "BCCK.WhitePositiveKernelLaws.stationary",
+        "BCCK.ColoredPositiveKernelLaws.stationary",
+        "BCCK.WhiteKernelOperatorStationary.stationary",
+        "BCCK.ColoredKernelOperatorStationary.stationary",
+        "BCCK.WhiteJointKernelFlow.composition",
+        "BCCK.ColoredJointKernelFlow.composition",
+        "BCCK.WhitePositiveKernelLaws.reversal",
+        "BCCK.ColoredPositiveKernelLaws.reversal"
+      ]
+    },
+    {
+      "id": "kernel-moments",
+      "label": "lem:regularized-flow",
+      "assertion_ids": [
+        "BCCK-P147-15",
+        "BCCK-P147-16"
+      ],
+      "declarations": [
+        "BCCK.WhiteKernelMoment.kernel_moment",
+        "BCCK.ColoredKernelMoment.kernel_moment",
+        "BCCK.WhiteKernelMoment.profile_moment",
+        "BCCK.ColoredKernelMoment.profile_moment"
+      ]
+    },
+    {
+      "id": "gasket-existence",
+      "label": null,
+      "assertion_ids": [
+        "BCCK-P186-05"
+      ],
+      "declarations": [
+        "BCCK.GasketAmendedTheoremA.white_exists_unique",
+        "BCCK.GasketAmendedTheoremA.colored_exists_unique"
+      ]
+    },
+    {
+      "id": "gasket-scaling",
+      "label": "prop:sg-solution-scaling",
+      "assertion_ids": [
+        "BCCK-P190-01",
+        "BCCK-P190-02"
+      ],
+      "declarations": [
+        "BCCK.GasketCanonicalSolutionDilation.white_field",
+        "BCCK.GasketCanonicalSolutionDilation.colored_field",
+        "BCCK.GasketCanonicalRateDilation.white_rate",
+        "BCCK.GasketCanonicalRateDilation.colored_rate"
+      ]
+    }
+  ]
+}

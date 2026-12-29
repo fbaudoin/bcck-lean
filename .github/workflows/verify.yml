@@ -5,6 +5,11 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+    inputs:
+      prepare_v1_release:
+        description: Create the v1.0.0 draft release with fresh verification evidence (main only)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -15,7 +20,6 @@ jobs:
     timeout-minutes: 120
     steps:
       - name: Free disk space for Lean build artifacts
-        # The hosted Ubuntu image includes an Android SDK this job does not use.
         run: sudo rm -rf /usr/local/lib/android
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -31,11 +35,116 @@ jobs:
           use-mathlib-cache: 'false'
       - name: Verify sources, build, and audit axioms
         run: bash lean-bcck/scripts/ci.sh
+      - name: Record verified source commit
+        if: success()
+        run: git rev-parse HEAD > build/lean-bcck/ci/COMMIT
       - name: Upload verification reports
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: bcck-verification
           path: build/lean-bcck/ci/
-          if-no-files-found: ignore
-          retention-days: 14
+          if-no-files-found: warn
+          retention-days: 90
+
+  manuscript:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install manuscript build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends latexmk texlive-latex-extra texlive-fonts-recommended lmodern poppler-utils
+      - name: Compile the unchanged formalized manuscript
+        run: |
+          set -euo pipefail
+          python3 -B check-release.py
+          mkdir -p build/manuscript
+          export SOURCE_DATE_EPOCH=$(git show -s --format=%ct HEAD)
+          latexmk -pdf -interaction=nonstopmode -halt-on-error -cd \
+            -outdir="$PWD/build/manuscript" paper-revised/bcck-formalization-revision.tex
+          if grep -Eq 'LaTeX Warning: (There were undefined references|Citation .* undefined)|Package .* Warning: .* undefined' build/manuscript/bcck-formalization-revision.log; then
+            echo 'Unresolved cross-reference or citation'; exit 1
+          fi
+          pdfinfo build/manuscript/bcck-formalization-revision.pdf > build/manuscript/pdfinfo.txt
+          pdfinfo paper-revised/bcck-formalization-revision.pdf > build/manuscript/repository-pdfinfo.txt
+          git rev-parse HEAD > build/manuscript/COMMIT
+          python3 -B check-release.py
+      - name: Upload manuscript build evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: bcck-manuscript
+          path: |
+            build/manuscript/bcck-formalization-revision.pdf
+            build/manuscript/bcck-formalization-revision.log
+            build/manuscript/bcck-formalization-revision.blg
+            build/manuscript/pdfinfo.txt
+            build/manuscript/repository-pdfinfo.txt
+            build/manuscript/COMMIT
+          if-no-files-found: warn
+          retention-days: 90
+
+  prepare-release:
+    # Explicit manual dispatch, or the maintainer's explicit release-marker
+    # commit on main. Never create a release from a pull request or fork.
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'workflow_dispatch' && inputs.prepare_v1_release) ||
+       (github.event_name == 'push' && contains(github.event.head_commit.message, '[prepare-v1.0.0]')))
+    needs: [verify, manuscript]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Check out exact verified revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Download verification evidence
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with:
+          name: bcck-verification
+          path: build/verified
+      - name: Download manuscript evidence
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with:
+          name: bcck-manuscript
+          path: build/manuscript-verified
+      - name: Prepare archive, manifest, and checksums
+        run: |
+          set -euo pipefail
+          test "$(cat build/verified/COMMIT)" = "$GITHUB_SHA"
+          test "$(cat build/manuscript-verified/COMMIT)" = "$GITHUB_SHA"
+          grep -qx 'version = "1.0.0"' lean-bcck/lakefile.toml
+          python3 -B check-release.py
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          for file in ('preflight/report.json', 'full/report.json'):
+              report = json.loads((Path('build/verified') / file).read_text())
+              assert report['passed'] and not report['revised_coverage']['pending_ids'], file
+          assert Path('build/verified/full/paper-signatures.log').stat().st_size
+          assert Path('build/verified/full/paper-imports.json').stat().st_size
+          PY
+          mkdir -p release-assets
+          cp paper-revised/bcck-formalization-revision.pdf release-assets/
+          cp RELEASE-MANIFEST.json release-assets/
+          printf '%s\n' "$GITHUB_SHA" > release-assets/VERIFIED-COMMIT.txt
+          (cd build && zip -q -r ../release-assets/bcck-verification.zip verified manuscript-verified)
+          (cd release-assets && sha256sum bcck-formalization-revision.pdf RELEASE-MANIFEST.json VERIFIED-COMMIT.txt bcck-verification.zip > SHA256SUMS)
+      - name: Create permanent-evidence draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # Do not replace an existing release or tag.
+          if gh release view v1.0.0 >/dev/null 2>&1 || git ls-remote --exit-code --tags origin refs/tags/v1.0.0 >/dev/null 2>&1; then
+            echo 'v1.0.0 already exists; inspect it rather than replacing it.'; exit 1
+          fi
+          gh release create v1.0.0 release-assets/* --draft --target "$GITHUB_SHA" \
+            --title 'BCCK Lean formalization v1.0.0' --notes-file docs/release-v1.0.0.md

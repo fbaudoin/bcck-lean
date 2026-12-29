@@ -1,0 +1,9 @@
+{
+  "title": "BCCK Lean formalization",
+  "description": "Lean formalization of the principal mathematical results of the 3 December 2026 repository revision of Intermittency for the parabolic Anderson model on spaces with sub-Gaussian heat kernel estimates, by Fabrice Baudoin, Hongyi Chen, Li Chen, and Søren Kjærsgaard. Documented cited results and the excluded numerical simulation are identified in the assertion inventory.",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "creators": [{"name": "Baudoin, Fabrice", "affiliation": "Aarhus University"}],
+  "keywords": ["Lean", "formalization", "parabolic Anderson model", "stochastic partial differential equations", "intermittency", "Dirichlet spaces"],
+  "related_identifiers": [{"identifier": "https://arxiv.org/abs/2610.20421v1", "relation": "isSupplementTo", "scheme": "url"}]
+}

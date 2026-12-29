@@ -23,3 +23,13 @@ The verifier checks both manuscript editions, the revised bibliography, revised 
 Both preflight and the aggregate verifier passed in completeness mode. The full Lake build completed 12,403 jobs. The aggregate audit accepted 33,336 declarations and only `propext`, `Classical.choice` and `Quot.sound` in their recursive dependencies. The inputs retained their recorded hashes throughout the build and audit. All seven verifier regression tests passed. Installed pinned dependencies and existing build caches were reused, with source rehashing and fresh compilation of the promoted proofs.
 
 In the assertion ledger, historical evidence paths identify records in the original handoff. Run the [verification workflow](../.github/workflows/verify.yml) to generate a report for this release. The release ledger preserves the stable IDs and locators and uses the repository manuscript filename.
+
+## Release organization (v1.0.0)
+
+The preceding verification counts are those of the original revised-manuscript
+release; the new release must generate its own reports. The paper-level entry
+point `BCCK.Paper` performs type and axiom checks for the principal declarations.
+See the [paper review](paper-review.md), [current coverage projection](current-coverage.json),
+[endpoint index](paper-endpoints.json) and [module guide](module-guide.md). The
+full historical ledger has not been rewritten. The release workflow checks all
+current source hashes and produces fresh evidence for the exact release commit.
