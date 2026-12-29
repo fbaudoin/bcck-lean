@@ -6,6 +6,7 @@ public import BCCK.GasketAmendedMildDilation
 public import BCCK.GasketCanonicalSolutionDilation
 public import BCCK.GasketCanonicalRateDilation
 public import BCCK.GasketWalkStrict
+public import BCCK.GasketStanding
 
 /-! # Paper: Gasket
 

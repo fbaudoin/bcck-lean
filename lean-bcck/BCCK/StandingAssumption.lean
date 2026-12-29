@@ -25,7 +25,6 @@ Symmetry, unit mass and the Chapman–Kolmogorov identity of the heat kernel are
 open MeasureTheory ProbabilityTheory Set Filter
 open scoped NNReal ENNReal Topology
 noncomputable section
-set_option linter.unusedSectionVars false
 namespace BCCK
 
 /-- Assumption 2.1 of the paper. -/

@@ -33,7 +33,10 @@ jobs:
         run: |
           cd lean-bcck
           lake exe cache get > /dev/null
-          lake build BCCK.NoiseLaw BCCK.StandingAssumption BCCK.Paper.Statements
+          lake build BCCK.Paper
+          lake env lean -DautoImplicit=false -DwarningAsError=true BCCK/Paper.lean > /tmp/paper.txt
+          grep -A40 'D-constants\|theorem[ABCD]_\|Lyapunov' /tmp/paper.txt | head -150
+          grep -A3 'depends on axioms' /tmp/paper.txt | tail -12
       - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         if: always()
         with:

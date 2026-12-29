@@ -32,6 +32,9 @@ source-line ranges and dispositions are in the [current coverage](current-covera
 
 ## Standing inputs and auxiliary binder review
 
+* `GasketStanding.exists_standingAssumption` proves that the canonical infinite gasket satisfies
+  `StandingAssumption` with its Hausdorff and walk dimensions. The bundled hypothesis is therefore
+  satisfiable, and Theorems A–D apply to the gasket.
 * `StandingAssumption` contains clauses (i), (ii), (iv) and (v) of Assumption 2.1. Unboundedness
   follows from the two volume bounds and clause (iii), `P_t 1 = 1`, from the transition laws.
   Local compactness and the geodesic property are not used. Completeness of `X` is an instance
