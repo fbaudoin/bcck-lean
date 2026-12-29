@@ -6,6 +6,7 @@ public import BCCK.Paper.Regularity
 public import BCCK.Paper.Flow
 public import BCCK.Paper.Intermittency
 public import BCCK.Paper.Gasket
+public import BCCK.Paper.Statements
 
 /-! # Principal statements of the revised BCCK paper
 

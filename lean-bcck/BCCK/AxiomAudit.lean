@@ -1774,6 +1774,9 @@ import all BCCK.Paper.Regularity
 import all BCCK.Paper.Flow
 import all BCCK.Paper.Intermittency
 import all BCCK.Paper.Gasket
+import all BCCK.NoiseLaw
+import all BCCK.StandingAssumption
+import all BCCK.Paper.Statements
 import all BCCK.Paper
 
 /-! # Actual declaration and recursive axiom audit
