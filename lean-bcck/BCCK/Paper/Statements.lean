@@ -89,12 +89,12 @@ theorem theoremA_colored {β : ℝ} (hβ : 0 < β) {u₀ : X → ℝ} (h₀ : Me
   have hD := (S.admissible_range hadm).2
   obtain ⟨u, hu, huniq⟩ := ColoredBoundedUniqueness.exists_unique_bounded S.μ S.kernel S.heat
     (S.dh / S.dw) S.Cp S.kernel_uniform α hα hr S.Cp_pos.le u₀ β W basis hD h₀ hb
-  refine ⟨u, hu, huniq, fun t ht x ↦ ⟨_, ?_, ?_⟩, fun q hq T ↦ ?_, fun hn t ht x ↦ ?_,
+  refine ⟨u, hu, huniq, fun t ht x ↦ ?_, fun q hq T ↦ ?_, fun hn t ht x ↦ ?_,
     fun hn hne t ht x ↦ ?_⟩
-  · exact AmendedTheoremA.Colored.ae_eq_chaos S.μ S.kernel S.heat (S.dh / S.dw) S.Cp
-      S.Cp_pos.le S.kernel_uniform α hα hr hD u₀ h₀ hb β t ht x W basis u hu
-  · exact ColoredSourceChaosSum.hasSum_value S.μ S.kernel S.heat (S.dh / S.dw) S.Cp
-      S.kernel_uniform α hα hr S.Cp_pos.le hD u₀ h₀ hb β W basis t ht x
+  · exact ⟨_, AmendedTheoremA.Colored.ae_eq_chaos S.μ S.kernel S.heat (S.dh / S.dw) S.Cp
+      S.Cp_pos.le S.kernel_uniform α hα hr hD u₀ h₀ hb β t ht x W basis u hu,
+      ColoredSourceChaosSum.hasSum_value S.μ S.kernel S.heat (S.dh / S.dw) S.Cp
+      S.kernel_uniform α hα hr S.Cp_pos.le hD u₀ h₀ hb β W basis t ht x⟩
   · exact AmendedTheoremAMoments.colored_finite_time_moments S.μ S.kernel S.heat
       (S.dh / S.dw) S.Cp S.Cp_pos.le S.kernel_uniform α hα hr hD u₀ h₀ hb β W basis u hu q hq T
   · exact AmendedTheoremA.Colored.ae_nonneg S.μ S.kernel S.heat S.kernel_continuousOn
@@ -273,13 +273,13 @@ theorem theoremA_white {β : ℝ} {u₀ : X → ℝ} (h₀ : Measurable u₀)
   have hr := S.ratio_lt_one hrec
   obtain ⟨u, hu, huniq⟩ := AmendedTheoremA.White.exists_unique_amended S.μ S.kernel S.heat
     (S.dh / S.dw) S.Cp S.kernel_uniform hr S.Cp_pos.le β u₀ h₀ hb W basis
-  refine ⟨u, hu, huniq, fun t ht x ↦ ⟨_, ?_, ?_⟩, fun q hq T ↦ ?_, fun hn t ht x ↦ ?_,
+  refine ⟨u, hu, huniq, fun t ht x ↦ ?_, fun q hq T ↦ ?_, fun hn t ht x ↦ ?_,
     fun hn hne t ht x ↦ ?_⟩
-  · exact AmendedTheoremA.White.ae_eq_chaos S.μ S.kernel S.heat (S.dh / S.dw) S.Cp
-      S.kernel_uniform hr S.Cp_pos.le β u₀ h₀ hb W basis t ht x u
-  · exact WhiteSourceChaosSum.hasSum_value S.μ S.kernel S.heat.measurable S.heat.nonneg
+  · exact ⟨_, AmendedTheoremA.White.ae_eq_chaos S.μ S.kernel S.heat (S.dh / S.dw) S.Cp
+      S.kernel_uniform hr S.Cp_pos.le β u₀ h₀ hb W basis t ht x u,
+      WhiteSourceChaosSum.hasSum_value S.μ S.kernel S.heat.measurable S.heat.nonneg
       S.heat.mass S.heat.symmetric S.heat.chapman (S.dh / S.dw) S.Cp S.kernel_diagonal hr
-      S.Cp_pos.le β u₀ h₀ hb W basis t ht x
+      S.Cp_pos.le β u₀ h₀ hb W basis t ht x⟩
   · exact WhiteChaosMomentRate.finite_time_moments S.μ S.kernel S.heat.measurable
       S.heat.nonneg S.heat.mass S.heat.symmetric S.heat.chapman (S.dh / S.dw) S.Cp
       S.kernel_diagonal hr S.Cp_pos.le β u₀ h₀ hb W basis u q hq T
