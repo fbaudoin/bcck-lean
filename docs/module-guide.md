@@ -27,12 +27,13 @@ lake env lean BCCK/Paper.lean
 The [paper review](paper-review.md) explains the correspondence to the paper's
 hypotheses and quantifiers; the [endpoint index](paper-endpoints.json) names
 its principal declarations. For individual assertions consult the current
-[coverage projection](current-coverage.json), or the historical full ledger.
+[coverage projection](current-coverage.json), or the
+[assertion ledger](../notes/shared/bcck-assertions.json) for the review records.
 
 `paper_inventory.py` computes the transitive local source import closure from
 actual import headers, including the bundled PAM modules; it lists both reached
 and other modules. The result is generated in `build/lean-bcck/ci/full/paper-imports.json`.
 This inventory measures source dependencies, not all elaborated declaration
 edges. External Mathlib imports are a boundary. Modules outside the paper
-closure are not necessarily unused: the full historical assertion ledger and
+closure are not necessarily unused: the assertion ledger and
 comprehensive BCCK audit may use them. Do not remove them solely on this basis.

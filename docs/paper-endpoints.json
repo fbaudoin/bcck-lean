@@ -77,6 +77,18 @@
       ]
     },
     {
+      "id": "B-increments",
+      "label": "thm:Holder",
+      "assertion_ids": [
+        "BCCK-P116-04",
+        "BCCK-P116-05"
+      ],
+      "declarations": [
+        "BCCK.StandingAssumption.increment_moments_colored",
+        "BCCK.StandingAssumption.increment_moments_white"
+      ]
+    },
+    {
       "id": "structural-wBE",
       "label": null,
       "assertion_ids": [
