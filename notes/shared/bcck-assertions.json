@@ -9296,6 +9296,23 @@
     "hypothesis_correspondence": "The witnesses are structural and precede every positive coupling and real order. The upper bound uses q≥2, the lower q>1. White rate_spec identifies the common original white mild rate. The positive-order bounds concern the same actual original canonical colored field for every nonzero nonnegative bounded profile and start.",
     "verification": "Actual declaration owner, full type, recursive axiom audit and independent mathematical review.",
     "limits": "exact uniform constants on source white and canonical colored quantitative rates"
+   },
+   "revised_review": {
+    "status": "lean",
+    "manuscript_sha256": "1564fa5a1dc040c7680fa11d12ed980241bba2698b98c9ee0a19e35c51ecf713",
+    "correspondence": "The exponents coloredLyapunov and whiteLyapunov are functions of the standing data, alpha, beta and the order. Theorem C identifies them with the logarithmic moment limits for every isonormal noise on every complete probability space. The constants c and C in Theorem D are chosen after the standing data and alpha and before beta and the order, and no noise occurs in the statement. The earlier bindings chose the constants after the noise and the Hilbert basis.",
+    "reviewer": "Claude (AI assistant), 2026-12-29; written together with the proof, not independently reviewed",
+    "declarations": [
+     "BCCK.NoiseLaw.chaos_moment_eq",
+     "BCCK.StandingAssumption.theoremC_colored",
+     "BCCK.StandingAssumption.theoremC_white",
+     "BCCK.StandingAssumption.theoremD_colored",
+     "BCCK.StandingAssumption.theoremD_white"
+    ],
+    "proof_sources": {
+     "lean-bcck/BCCK/NoiseLaw.lean": "69e57dbcfb6ccfeac2b966f6b82270ebbad041427401102cc061e033cfbcb918",
+     "lean-bcck/BCCK/Paper/Statements.lean": "e01c722e2289ae4ca5c83d97501b87492e0f4f0bb00e0f0ee6dea25c455cd5b5"
+    }
    }
   },
   {

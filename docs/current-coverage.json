@@ -3642,13 +3642,13 @@
         }
       ],
       "declarations": [
-        "BCCK.ColoredCanonicalQuantitativeRate.bounds",
-        "BCCK.SourceColoredCanonicalRate.bounds",
-        "BCCK.SourceWhiteIntermittency.lower_scaling",
-        "BCCK.SourceWhiteRateFamily.rate_spec",
-        "BCCK.SourceWhiteRateUpper.upper_scaling"
+        "BCCK.NoiseLaw.chaos_moment_eq",
+        "BCCK.StandingAssumption.theoremC_colored",
+        "BCCK.StandingAssumption.theoremC_white",
+        "BCCK.StandingAssumption.theoremD_colored",
+        "BCCK.StandingAssumption.theoremD_white"
       ],
-      "correspondence": "Independent Phase 63 source and binder correspondence against actual compiled Lean types."
+      "correspondence": "The exponents coloredLyapunov and whiteLyapunov are functions of the standing data, alpha, beta and the order. Theorem C identifies them with the logarithmic moment limits for every isonormal noise on every complete probability space. The constants c and C in Theorem D are chosen after the standing data and alpha and before beta and the order, and no noise occurs in the statement. The earlier bindings chose the constants after the noise and the Hilbert basis."
     },
     {
       "id": "BCCK-P019-02",

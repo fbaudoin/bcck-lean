@@ -4,6 +4,10 @@ The formalization targets the 3 December 2026 revision of Fabrice Baudoin,
 Hongyi Chen, Li Chen and Søren Kjærsgaard, *Intermittency for the parabolic
 Anderson model on spaces with sub-Gaussian heat kernel estimates*.
 
+Theorems A–D are stated in `BCCK.Paper.Statements` from one bundled form of
+Assumption 2.1. The Lyapunov exponents and the constants in Theorem D do not
+depend on the noise, and the infinite gasket is shown to satisfy the assumption.
+
 The release retains the mathematical sources and pinned Lean/Mathlib/PAM
 configuration, adds a paper-facing interface, thematic imports, a current
 assertion inventory, a principal-statement review and compiled signature
