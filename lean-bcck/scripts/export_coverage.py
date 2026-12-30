@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Generate and validate the reader-facing current-edition coverage inventory.
+"""Generate and validate the reader-facing coverage inventory.
 
-The full historical assertion ledger is authoritative.  This projection removes
-outdated checkpoint fields, without upgrading any disposition or asserting
-semantic equivalence from a source hash or declaration name.
+The assertion ledger is authoritative. This projection keeps, for each assertion, its status,
+location, declarations and written correspondence. It neither changes a disposition nor
+asserts semantic equivalence from a source hash or declaration name.
 """
 from collections import Counter
 from pathlib import Path
@@ -22,6 +22,14 @@ def project(inventory):
     for atom in inventory['atoms']:
         review = atom.get('revised_review', {})
         doc = atom.get('documentary_review', {})
+        binding = atom.get('lean_binding', {})
+        if review:
+            correspondence = review['correspondence']
+        elif binding:
+            correspondence = ' '.join(filter(None, (binding['hypothesis_correspondence'],
+                                                    binding.get('quantifier_correspondence'))))
+        else:
+            correspondence = doc['scope']
         status = revised_status(atom)
         row = {
             'id': atom['id'], 'claim': atom['claim'],
@@ -30,7 +38,7 @@ def project(inventory):
                 {key: occurrence['revised_source'][key] for key in ('start_line', 'end_line', 'span_sha256')}
                 for occurrence in atom['source_occurrences']],
             'declarations': sorted(set(review.get('declarations', atom['lean_declarations']))),
-            'correspondence': review.get('correspondence', atom.get('assertion_review', '')),
+            'correspondence': correspondence,
         }
         if 'disposition' in doc and not review:
             row['documentary_disposition'] = doc['disposition']
@@ -49,10 +57,11 @@ def project(inventory):
         raise ValueError('Current dispositions disagree with the revised completion record')
     return {
         'schema': 'bcck-current-coverage/v1',
-        'description': 'Current-edition projection of the full historical assertion ledger; not an independent semantic certificate.',
+        'description': 'Projection of the assertion ledger. Correspondences are written review judgements, not a mechanical certificate.',
         'source': revision['file'], 'source_sha256': revision['revised_sha256'],
         'bibliography_sha256': revision['bibliography_sha256'],
-        'scope': inventory['revised_scope'], 'counts': counts,
+        'scope': inventory['revised_scope'], 'limitations': inventory['limitations'],
+        'counts': counts,
         'labels': revision['labels'], 'assertions': rows,
     }
 

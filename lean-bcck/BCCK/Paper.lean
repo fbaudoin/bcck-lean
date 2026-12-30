@@ -65,6 +65,12 @@ source-hypothesis correspondence and its limitations.
 #check @BCCK.AmendedTheoremB.White.holder_modification
 #print axioms BCCK.AmendedTheoremB.White.holder_modification
 
+/-! ## B-increments -/
+#check @BCCK.StandingAssumption.increment_moments_colored
+#print axioms BCCK.StandingAssumption.increment_moments_colored
+#check @BCCK.StandingAssumption.increment_moments_white
+#print axioms BCCK.StandingAssumption.increment_moments_white
+
 /-! ## structural-wBE -/
 #check @BCCK.SourceStandingHeatHarnackApplication.source
 #print axioms BCCK.SourceStandingHeatHarnackApplication.source

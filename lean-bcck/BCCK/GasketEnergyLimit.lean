@@ -2,8 +2,8 @@ module
 public import BCCK.GasketCellEnergy
 public import Mathlib.Topology.Instances.ENNReal.Lemmas
 
-/-! The actual increasing renormalized cell energies. This constructs an extended energy,
-not yet the complete resistance form, its regularity, or its generator. -/
+/-! The actual increasing renormalized cell energies. This constructs an extended energy.
+The resistance form, its regularity and its generator are not treated in this file. -/
 @[expose] public section
 open scoped BigOperators ENNReal
 noncomputable section

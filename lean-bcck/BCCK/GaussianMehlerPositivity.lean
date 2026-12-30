@@ -7,7 +7,7 @@ has exactly the original standard coordinate's null sets. The extended-integral
 zero criterion persists after averaging ANY remaining measure; no integrability
 or equivalence of infinite-dimensional conditional laws is assumed. The actual
 copied-average L² operator is positivity improving in this one-coordinate case.
-This is a finite-block foundation, not yet positivity improvement of full damping.
+Positivity improvement of the full damping operator is not treated in this file.
 -/
 
 @[expose] public section

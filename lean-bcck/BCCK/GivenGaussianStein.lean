@@ -5,8 +5,8 @@ public import BCCK.IsonormalData
 /-! # Ordinary cylinder integration by parts for ORIGINAL given isonormal noise
 
 Finite laws and covariances are derived from the actual original given W.
-Repeated and dependent directions are allowed. This does not yet identify
-all smooth cylinders with the closed chaos-gradient domain.
+Repeated and dependent directions are allowed. The relation of
+smooth cylinders to the closed chaos-gradient domain is not treated in this file.
 -/
 
 @[expose] public section

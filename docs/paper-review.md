@@ -74,6 +74,11 @@ source-line ranges and dispositions are in the [current coverage](current-covera
   functions of the standing data, α, β and q. `theoremC_colored` and `theoremC_white` identify
   them with the moment limits for every noise, and no noise occurs in `theoremD_colored` or
   `theoremD_white`. This is the dependence of constants stated before Theorem D in the paper.
+* `increment_moments_colored` and `increment_moments_white` are the increment estimate of the
+  theorem on Hölder regularity (`thm:Holder`), for every solution in the moment class. The
+  constant is chosen after the standing data, α, the wBE exponent and constant, β, the time
+  interval, the two orders, the moment order and a bound N ≥ ‖u₀‖_∞. It is chosen before the
+  probability space, the noise and the initial condition.
 * For the gasket, `GasketSourceHeatData` instantiates the original semigroup,
   generator, process and heat kernel contracts, and the canonical scaling
   theorem is about joint distributions on arbitrary indexed families.
@@ -94,4 +99,7 @@ independent atom-by-atom or kernel-level verification. The reproducible
 verification commands check hashes, coverage dispositions, endpoint names,
 elaborated types and recursive axiom dependencies; they do not automatically
 prove that an English or LaTeX sentence is equivalent to a Lean proposition.
-The full historical ledger retains earlier limitations and decisions.
+The ledger as it stood before the revision of its records, with the earlier
+limitations and decisions, is preserved at tag `v0.1.0`. The completeness of the
+division of the manuscript into 889 assertions has not been independently
+certified.

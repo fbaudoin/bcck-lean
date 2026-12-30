@@ -14,6 +14,6 @@
   "paper_source_sha256": "957bf27ae6bdaed92397cd8a27051c986d2dcd5f61b759af2f02ecd75916f591",
   "imported_module": "PAM.ContractiveEvolutionResolvent",
   "module_source_sha256": "c41aed2f8aa939e889899c789410ec2f9afcc01a9beaafeb42619c594903b544",
-  "coverage": "bootstrap import only; no BCCK theorem claimed",
+  "coverage": "This file pins the toolchain, Mathlib and the bundled PAM package. See docs/current-coverage.json for the coverage of the paper.",
   "bcck_manifest_sha256": "2c33f81719ac40f5ffc6467fd5582245653cd58f0fda0d47cffe74d83e54a9c1"
 }

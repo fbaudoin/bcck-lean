@@ -23,4 +23,13 @@ is generated for the release commit rather than copied from an older run.
 
 Build from the checkout root with `bash lean-bcck/scripts/ci.sh`.
 See the [repository README](https://github.com/fbaudoin/bcck-lean/blob/main/README.md).
-Sources and repository revision: CC BY 4.0.
+The BCCK formalization is released under the Apache License 2.0. The manuscript
+and the bundled PAM sources are under CC BY 4.0.
+
+The AI models GPT-6.1 Sol, GPT-6.2 Sol and Claude Opus 5.5 carried out the Lean
+formalization under the supervision of Fabrice Baudoin and Alexandre Reber.
+Claude Opus 5.6 polished and checked it, and wrote the paper-level statements.
+
+This work is supported by the European Research Council (ERC) through the RanGe
+project (grant agreement No. 101199772) under the European Union's Horizon
+Europe programme.
