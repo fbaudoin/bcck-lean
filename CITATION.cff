@@ -3,6 +3,14 @@ message: "If you use this formalization, cite the software and the associated pa
 title: "Intermittency for the parabolic Anderson model on spaces with sub-Gaussian heat kernel estimates in Lean 4"
 type: software
 version: 1.0.0
+date-released: "2026-12-30"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25791694"
+    description: "Version 1.0.0, archived on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25791693"
+    description: "All versions; resolves to the latest archived version"
 repository-code: "https://github.com/fbaudoin/bcck-lean"
 license: Apache-2.0
 keywords:

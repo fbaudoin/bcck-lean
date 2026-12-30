@@ -82,7 +82,7 @@ Both packages belong together: `lean-bcck/` contains the library `BCCK`, and `le
 
 ## Citation
 
-For the mathematical results, cite the [paper](https://arxiv.org/abs/2610.20421). For the formalization, use the [software citation](CITATION.cff) and include the tag or commit you used. The [release procedure](docs/release-checklist.md) describes how a release is verified and archived.
+For the mathematical results, cite the [paper](https://arxiv.org/abs/2610.20421). For the formalization, use the [software citation](CITATION.cff) and include the tag or commit you used. Version 1.0.0 is archived at [doi:10.5281/zenodo.25791694](https://doi.org/10.5281/zenodo.25791694), and [doi:10.5281/zenodo.25791693](https://doi.org/10.5281/zenodo.25791693) always resolves to the latest archived version. The [release procedure](docs/release-checklist.md) describes how a release is verified and archived.
 
 ## AI disclosure
 
