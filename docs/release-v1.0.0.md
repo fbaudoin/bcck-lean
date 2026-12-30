@@ -26,6 +26,10 @@ See the [repository README](https://github.com/fbaudoin/bcck-lean/blob/main/READ
 The BCCK formalization is released under the Apache License 2.0. The manuscript
 and the bundled PAM sources are under CC BY 4.0.
 
-The Lean code was written with GPT-6.2 Sol and Claude Opus 5.5 under the
-supervision of Fabrice Baudoin and his graduate student Alexandre, and Claude
-Opus 5.6 was used for polishing and checking.
+The AI models GPT-6.1 Sol, GPT-6.2 Sol and Claude Opus 5.5 carried out the Lean
+formalization under the supervision of Fabrice Baudoin and Alexandre Reber.
+Claude Opus 5.6 polished and checked it, and wrote the paper-level statements.
+
+This work is supported by the European Research Council (ERC) through the RanGe
+project (grant agreement No. 101199772) under the European Union's Horizon
+Europe programme.

@@ -4,7 +4,13 @@ The formalization targets the 3 December 2026 revision with TeX SHA-256 `1564fa5
 
 ## Who wrote and reviewed the formalization
 
-The [README](../README.md#how-the-formalization-was-produced) says how the Lean code was produced. The review records in the ledger come from within the project, and the `reviewer` fields are kept as they were written. "Alexandre" is a graduate student of Fabrice Baudoin, who assisted with the formalization and supervised it with him. In these records "independent" is used relative to the author of the proof concerned. It does not refer to a review from outside the project. Records marked "Claude (AI assistant)" were written by Claude Opus 5.6 and have not been reviewed by anyone else.
+The [README](../README.md#ai-disclosure) says how the Lean code was produced. The `reviewer` fields of the ledger are kept as they were written. They should be read as follows.
+
+- **"Alexandre / …"** These reviews were carried out by AI agents, GPT-6.1 Sol and GPT-6.2 Sol, used by Alexandre Reber, a graduate student of Fabrice Baudoin. He assisted with the formalization and supervised it with him, but he did not carry out these reviews himself. Names such as "root assistant" or "parameters assistant" in these entries refer to the agents.
+- **"Claude (AI assistant)"** These records were written by Claude Opus 5.6 and have not been reviewed by anyone else.
+- **"Independent … review"** without a name. These records do not say who carried out the review.
+
+In all of them "independent" means separate from the author of the proof concerned. It does not indicate a review from outside the project, and the records do not document one.
 
 ## Proof correspondence
 

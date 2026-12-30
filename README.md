@@ -53,17 +53,31 @@ Developers can import `BCCK` for the entire released library, or `BCCK.Paper` fo
 
 See the [release procedure](docs/release-checklist.md) for producing a verified draft with permanent evidence, the source commit and checksums, and for archival. Use the [citation metadata](CITATION.cff) when citing the formalization; cite the associated paper as well.
 
-## How the formalization was produced
+## AI disclosure
 
-The Lean code was written by AI systems, GPT-6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic), under the supervision of Fabrice Baudoin and of his graduate student Alexandre, who also assisted with the formalization. Claude Opus 5.6 was then used for polishing and checking. In that stage it also wrote the modules [`StandingAssumption`](lean-bcck/BCCK/StandingAssumption.lean), [`Paper.Statements`](lean-bcck/BCCK/Paper/Statements.lean), [`NoiseLaw`](lean-bcck/BCCK/NoiseLaw.lean) and [`GasketStanding`](lean-bcck/BCCK/GasketStanding.lean).
+The AI models GPT-6.1 Sol, GPT-6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic) carried out the Lean formalization under the supervision of Fabrice Baudoin and of his graduate student Alexandre Reber, who also assisted with it. Work began with GPT-6.1 Sol. Claude Opus 5.6 was then used for polishing and checking. In that stage it also wrote the modules [`StandingAssumption`](lean-bcck/BCCK/StandingAssumption.lean), [`Paper.Statements`](lean-bcck/BCCK/Paper/Statements.lean), [`NoiseLaw`](lean-bcck/BCCK/NoiseLaw.lean) and [`GasketStanding`](lean-bcck/BCCK/GasketStanding.lean).
 
-Lean checks the proofs, whoever wrote them. It does not check that the definitions and statements express those of the paper. The [paper review](docs/paper-review.md) and the [correspondence audit](docs/formalization-audit.md) discuss this point. These reviews were made within the project, partly by AI systems, and are not an external review.
+Lean checks the proofs, whoever wrote them. It does not check that the definitions and statements express those of the paper. The [paper review](docs/paper-review.md) and the [correspondence audit](docs/formalization-audit.md) discuss this point. Most of the recorded reviews were carried out by AI agents, and the records do not document an external review. The manuscript has a separate disclosure about its own preparation.
+
+## Funding
+
+![Funded by the European Union — European Research Council](docs/assets/eu-erc.svg)
+
+This work is supported by the European Research Council (ERC) through the
+[RanGe project](https://cordis.europa.eu/project/id/101199772)
+(*Random dynamics and Geometric analysis*, grant agreement No. 101199772)
+under the European Union’s Horizon Europe programme.
+
+Funded by the European Union. Views and opinions expressed are however those
+of the author(s) only and do not necessarily reflect those of the European
+Union or the European Research Council Executive Agency. Neither the European
+Union nor the granting authority can be held responsible for them.
 
 ## License and attribution
 
 The BCCK formalization, its scripts and its documentation are released under the [Apache License 2.0](LICENSE). Two parts of the repository are under [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) instead:
 
 - **The paper.** The manuscript in `paper-revised/`, the original preprint in `references/` and the passages of the paper quoted in `notes/` and `docs/` are the work of Fabrice Baudoin, Hongyi Chen, Li Chen, and Søren Kjærsgaard. [arXiv:2610.20421v1](https://arxiv.org/abs/2610.20421v1)
-- **The bundled PAM sources in `lean/`.** They come from the Moment-growth snapshot `3cc99baf9b347ebcef5d1da462251ec7bb9445aa`, with the source hashes listed in [PAM provenance](PAM-DEPENDENCIES.json), and are released with permission under CC BY 4.0.
+- **The bundled PAM sources in `lean/`.** They belong to Fabrice Baudoin and his coauthors, come from the Moment-growth snapshot `3cc99baf9b347ebcef5d1da462251ec7bb9445aa`, with the source hashes listed in [PAM provenance](PAM-DEPENDENCIES.json), and are released with permission under CC BY 4.0.
 
 The version at tag `v0.1.0` was released under CC BY 4.0. Other third-party dependencies retain their respective licenses.

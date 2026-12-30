@@ -8,7 +8,8 @@
   "limitations": [
     "The correspondence between a sentence of the manuscript and a Lean declaration is a written review judgement. The scripts check source hashes, locators, declaration names and recursive axioms. They do not check that the two statements are equivalent.",
     "The completeness of the division of the manuscript into 889 assertions has not been independently certified.",
-    "The lean_binding and partial_lean_evidence records describe the state at the time they were written, and some mention work that was completed later. Where a row has a revised_review, that record takes precedence."
+    "The lean_binding and partial_lean_evidence records describe the state at the time they were written, and some mention work that was completed later. Where a row has a revised_review, that record takes precedence.",
+    "The reviews recorded under the name of Alexandre were carried out by AI agents (GPT-6.1 Sol and GPT-6.2 Sol) used by Alexandre Reber, not by him personally. In all records, 'independent' means separate from the author of the proof concerned and does not indicate a review from outside the project."
   ],
   "counts": {
     "documentary": 150,
