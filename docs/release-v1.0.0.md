@@ -23,8 +23,8 @@ The assets are the manuscript, the verification evidence generated for this comm
 audit, principal statements and import closure) and SHA-256 checksums. To repeat the verification,
 run `bash lean-bcck/scripts/ci.sh` from the root of the repository.
 
-The BCCK formalization is under the Apache License 2.0. The manuscript and the bundled PAM sources
-are under CC BY 4.0.
+The Lean code, the scripts and the documentation are under the Apache License 2.0. The manuscript is
+under CC BY 4.0.
 
 The AI models GPT-6.1 Sol, GPT-6.2 Sol and Claude Opus 5.5 carried out the Lean formalization under
 the supervision of Fabrice Baudoin and Alexandre Reber. Claude Opus 5.6 polished and checked it, and

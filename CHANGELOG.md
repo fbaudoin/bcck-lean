@@ -24,8 +24,8 @@ First release organized around the paper. It targets the revision of 3 December 
 
 ### Changed
 
-* The code, the scripts and the documentation are under the Apache License 2.0. The manuscript and
-  the bundled PAM sources stay under CC BY 4.0.
+* The code, including the bundled PAM sources, the scripts and the documentation are under the
+  Apache License 2.0. The manuscript stays under CC BY 4.0.
 * The [assertion ledger](notes/shared/bcck-assertions.json) no longer contains the planning fields of
   November 2026. The [audit page](docs/formalization-audit.md) says who carried out the reviews.
 

@@ -106,9 +106,10 @@ Union nor the granting authority can be held responsible for them.
 
 ## License and attribution
 
-The BCCK formalization, its scripts and its documentation are released under the [Apache License 2.0](LICENSE). Two parts of the repository are under [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) instead:
+The Lean code in `lean-bcck/` and `lean/`, the scripts and the documentation are released under the [Apache License 2.0](LICENSE).
 
-- **The paper.** The manuscript in `paper-revised/`, the original preprint in `references/` and the passages of the paper quoted in `notes/` and `docs/` are the work of Fabrice Baudoin, Hongyi Chen, Li Chen, and Søren Kjærsgaard. [arXiv:2610.20421v1](https://arxiv.org/abs/2610.20421v1)
-- **The bundled PAM sources in `lean/`.** They belong to Fabrice Baudoin and his coauthors, come from the Moment-growth snapshot `3cc99baf9b347ebcef5d1da462251ec7bb9445aa`, with the source hashes listed in [PAM provenance](PAM-DEPENDENCIES.json), and are released with permission under CC BY 4.0.
+The PAM sources in `lean/` belong to Fabrice Baudoin and his coauthors, who agreed to this license. They come from the Moment-growth snapshot `3cc99baf9b347ebcef5d1da462251ec7bb9445aa`, with the source hashes listed in [PAM provenance](PAM-DEPENDENCIES.json).
+
+The paper is not covered by the Apache license. The manuscript in `paper-revised/`, the original preprint in `references/` and the passages of the paper quoted in `notes/` and `docs/` are the work of Fabrice Baudoin, Hongyi Chen, Li Chen and Søren Kjærsgaard, and are under [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) ([arXiv:2610.20421v1](https://arxiv.org/abs/2610.20421v1)).
 
 The version at tag `v0.1.0` was released under CC BY 4.0. Other third-party dependencies retain their respective licenses.

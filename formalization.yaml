@@ -14,7 +14,7 @@ project:
     - Fabrice Baudoin
   responsible_maintainers:
     - Fabrice Baudoin
-  license: Apache-2.0 (the bundled PAM sources in lean/ are under CC-BY-4.0)
+  license: Apache-2.0
 classification:
   arxiv:
     - math.PR
