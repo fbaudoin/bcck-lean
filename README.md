@@ -53,8 +53,17 @@ Developers can import `BCCK` for the entire released library, or `BCCK.Paper` fo
 
 See the [release procedure](docs/release-checklist.md) for producing a verified draft with permanent evidence, the source commit and checksums, and for archival. Use the [citation metadata](CITATION.cff) when citing the formalization; cite the associated paper as well.
 
+## How the formalization was produced
+
+The Lean code was written by AI systems, GPT-6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic), under the supervision of Fabrice Baudoin and of his graduate student Alexandre, who also assisted with the formalization. Claude Opus 5.6 was then used for polishing and checking. In that stage it also wrote the modules [`StandingAssumption`](lean-bcck/BCCK/StandingAssumption.lean), [`Paper.Statements`](lean-bcck/BCCK/Paper/Statements.lean), [`NoiseLaw`](lean-bcck/BCCK/NoiseLaw.lean) and [`GasketStanding`](lean-bcck/BCCK/GasketStanding.lean).
+
+Lean checks the proofs, whoever wrote them. It does not check that the definitions and statements express those of the paper. The [paper review](docs/paper-review.md) and the [correspondence audit](docs/formalization-audit.md) discuss this point. These reviews were made within the project, partly by AI systems, and are not an external review.
+
 ## License and attribution
 
-The BCCK formalization and repository revision are released under [Creative Commons Attribution 4.0 International](LICENSE). The original preprint and its supplied source are attributed to Fabrice Baudoin, Hongyi Chen, Li Chen, and Søren Kjærsgaard under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [arXiv:2610.20421v1](https://arxiv.org/abs/2610.20421v1)
+The BCCK formalization, its scripts and its documentation are released under the [Apache License 2.0](LICENSE). Two parts of the repository are under [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) instead:
 
-The bundled PAM sources come from the Moment-growth snapshot `3cc99baf9b347ebcef5d1da462251ec7bb9445aa` with the source hashes listed in [PAM provenance](PAM-DEPENDENCIES.json). The bundled snapshot is released with permission under [CC BY 4.0](LICENSE). Other third-party dependencies retain their respective licenses.
+- **The paper.** The manuscript in `paper-revised/`, the original preprint in `references/` and the passages of the paper quoted in `notes/` and `docs/` are the work of Fabrice Baudoin, Hongyi Chen, Li Chen, and Søren Kjærsgaard. [arXiv:2610.20421v1](https://arxiv.org/abs/2610.20421v1)
+- **The bundled PAM sources in `lean/`.** They come from the Moment-growth snapshot `3cc99baf9b347ebcef5d1da462251ec7bb9445aa`, with the source hashes listed in [PAM provenance](PAM-DEPENDENCIES.json), and are released with permission under CC BY 4.0.
+
+The version at tag `v0.1.0` was released under CC BY 4.0. Other third-party dependencies retain their respective licenses.

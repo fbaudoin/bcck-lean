@@ -2,6 +2,10 @@
 
 The formalization targets the 3 December 2026 revision with TeX SHA-256 `1564fa5a1dc040c7680fa11d12ed980241bba2698b98c9ee0a19e35c51ecf713` and bibliography SHA-256 `ce7d92b8e8d20aff1c29165a995c1625576af0e46399a132a04adcdada30b4aa`. The ledger has 889 stable assertion IDs. Of these, 715 have Lean dispositions and 150 have documentary dispositions. The simulation subsection contributes 16 excluded rows. Eight rows from the earlier composition and positivity arguments are superseded. The original source index, manuscript, figures, bibliography and Lake pins remain available with their original hashes. [Revised TeX](../paper-revised/bcck-formalization-revision.tex) · [Current ledger](../notes/shared/bcck-assertions.json) · [Archived source index](../notes/shared/bcck-source-index.json)
 
+## Who wrote and reviewed the formalization
+
+The [README](../README.md#how-the-formalization-was-produced) says how the Lean code was produced. The review records in the ledger come from within the project, and the `reviewer` fields are kept as they were written. "Alexandre" is a graduate student of Fabrice Baudoin, who assisted with the formalization and supervised it with him. In these records "independent" is used relative to the author of the proof concerned. It does not refer to a review from outside the project. Records marked "Claude (AI assistant)" were written by Claude Opus 5.6 and have not been reviewed by anyone else.
+
 ## Proof correspondence
 
 - **Temporal covariance and Gaussian positivity.** `RevisedNoiseClaims` proves a.e.-in-time absolute spatial integrability and integrability of the signed pairing in time for actual temporal L² elements. It uses the original Riesz completion and admissible physical representatives. The positive-mean Ornstein–Uhlenbeck implication is proved for the original isonormal process and Gaussian coordinates. The white branch retains product-measure L². [Covariance and positivity module](../lean-bcck/BCCK/RevisedNoiseClaims.lean) · [Üstünel, Corollary 6.1.7](https://arxiv.org/pdf/1003.1649v2#page=66)

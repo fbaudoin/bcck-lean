@@ -6,7 +6,7 @@ public import Mathlib.Analysis.SpecificLimits.Basic
 
 Actual close-net edges imply Cauchy chains and limits in the original complete
 target, with uniform geometric tail and same-scale modulus estimates. This
-deterministic lemma does not yet assert a measurable stochastic modification.
+deterministic lemma does not assert a measurable stochastic modification.
 -/
 
 @[expose] public section
