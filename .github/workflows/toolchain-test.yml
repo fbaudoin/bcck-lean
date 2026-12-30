@@ -1,0 +1,43 @@
+# Temporary: fast compile feedback on this branch only. Remove before merging.
+name: Test of the stable toolchain
+on:
+  push:
+    branches: [toolchain-test]
+permissions:
+  contents: read
+concurrency:
+  group: toolchain-test
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - run: sudo rm -rf /usr/local/lib/android
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          lake-package-directory: lean-bcck
+          auto-config: 'false'
+          build: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'false'
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: build
+          key: bcck-stable-${{ github.sha }}
+          restore-keys: bcck-stable-
+      - name: Build
+        run: |
+          cd lean-bcck
+          lake exe cache get > /dev/null
+          lake build 2>&1 | tee /tmp/build.log || true
+          echo "FAILED MODULES"; grep -c '^✖' /tmp/build.log || true; grep '^✖' /tmp/build.log || true
+          test "$(grep -c '^✖' /tmp/build.log)" = 0
+      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: always()
+        with:
+          path: build
+          key: bcck-stable-${{ github.sha }}
