@@ -37,3 +37,5 @@ This inventory measures source dependencies, not all elaborated declaration
 edges. External Mathlib imports are a boundary. Modules outside the paper
 closure are not necessarily unused: the assertion ledger and
 comprehensive BCCK audit may use them. Do not remove them solely on this basis.
+In version 1.0.0 the closure contains 1,303 of the 1,763 BCCK modules. To take
+only the results of the paper from this library, take that closure.

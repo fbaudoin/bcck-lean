@@ -1,10 +1,17 @@
 cff-version: 1.2.0
 message: "If you use this formalization, cite the software and the associated paper."
-title: "BCCK Lean formalization"
+title: "Intermittency for the parabolic Anderson model on spaces with sub-Gaussian heat kernel estimates in Lean 4"
 type: software
 version: 1.0.0
 repository-code: "https://github.com/fbaudoin/bcck-lean"
 license: Apache-2.0
+keywords:
+  - Lean 4
+  - formal verification
+  - parabolic Anderson model
+  - intermittency
+  - sub-Gaussian heat kernel estimates
+  - Dirichlet forms
 authors:
   - family-names: Baudoin
     given-names: Fabrice

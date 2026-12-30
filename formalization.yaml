@@ -1,0 +1,95 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Intermittency for the parabolic Anderson model on spaces with sub-Gaussian heat kernel estimates
+  description: >-
+    The parabolic Anderson model driven by Gaussian noise that is white in time and white or
+    Riesz-colored in space, on an Ahlfors regular metric measure space with a strongly local regular
+    Dirichlet form and two-sided sub-Gaussian heat kernel estimates. The library proves existence,
+    uniqueness, the Wiener chaos expansion and strict positivity of the mild solution, its local
+    Hölder continuity, the existence of the moment Lyapunov exponents of every real order p >= 1,
+    and two-sided bounds on them with constants independent of the coupling and of p. The standing
+    assumption is proved for the infinite Sierpinski gasket.
+  authors:
+    - Fabrice Baudoin
+  responsible_maintainers:
+    - Fabrice Baudoin
+  license: Apache-2.0 (the bundled PAM sources in lean/ are under CC-BY-4.0)
+classification:
+  arxiv:
+    - math.PR
+  msc2020:
+    - 60H15
+    - 60K37
+    - 31C25
+    - 28A80
+sources:
+  - title: Intermittency for the parabolic Anderson model on spaces with sub-Gaussian heat kernel estimates
+    authors:
+      - Fabrice Baudoin
+      - Hongyi Chen
+      - Li Chen
+      - Søren Kjærsgaard
+    id: https://arxiv.org/abs/2610.20421
+    type: preprint
+    location: Theorems A-D, the moment estimate for the increments (thm:Holder) and the section on the infinite Sierpinski gasket
+    relationship: formalizes
+    license: CC-BY-4.0
+    author_endorsement: participated
+    note: >-
+      The formalized text is the revision of 3 December 2026 in paper-revised/, not arXiv version 1.
+      The revision adds a bound on second moments to the definition of a mild solution.
+status:
+  scope: >-
+    Theorems A-D, the estimates and constructions that they use, the fundamental solution and its
+    flow, and the infinite Sierpinski gasket. The simulations and figures are not formalized.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: BCCK.StandingAssumption.theoremA_colored
+      file: lean-bcck/BCCK/Paper/Statements.lean
+    - declaration: BCCK.StandingAssumption.theoremA_white
+      file: lean-bcck/BCCK/Paper/Statements.lean
+    - declaration: BCCK.StandingAssumption.theoremB_colored
+      file: lean-bcck/BCCK/Paper/Statements.lean
+    - declaration: BCCK.StandingAssumption.theoremB_white
+      file: lean-bcck/BCCK/Paper/Statements.lean
+    - declaration: BCCK.StandingAssumption.increment_moments_colored
+      file: lean-bcck/BCCK/Paper/Statements.lean
+    - declaration: BCCK.StandingAssumption.increment_moments_white
+      file: lean-bcck/BCCK/Paper/Statements.lean
+    - declaration: BCCK.StandingAssumption.theoremC_colored
+      file: lean-bcck/BCCK/Paper/Statements.lean
+    - declaration: BCCK.StandingAssumption.theoremC_white
+      file: lean-bcck/BCCK/Paper/Statements.lean
+    - declaration: BCCK.StandingAssumption.theoremD_colored
+      file: lean-bcck/BCCK/Paper/Statements.lean
+    - declaration: BCCK.StandingAssumption.theoremD_white
+      file: lean-bcck/BCCK/Paper/Statements.lean
+    - declaration: BCCK.GasketStanding.exists_standingAssumption
+      file: lean-bcck/BCCK/GasketStanding.lean
+fidelity:
+  divergences: >-
+    The noise is given by its covariance as an isonormal process on a complete probability space, and
+    colored and white noise are treated by separate statements. Local compactness and the geodesic
+    property of the space are not used, so they are not assumed. The exact Lyapunov exponents of
+    Ghosal and Lin on the real line are a hypothesis of the comparison that follows Theorem D, and of
+    no other result. See docs/paper-review.md.
+automation:
+  methods:
+    - method: agent
+      models: [gpt-6.1-sol, gpt-6.2-sol, claude-opus-5.5]
+      prompting_notes: Lean formalization, supervised by Fabrice Baudoin and Alexandre Reber.
+    - method: agent
+      models: [claude-opus-5.6]
+      prompting_notes: Polishing and checking, and the paper-level statements in BCCK.Paper.Statements.
+  notes: The README and docs/formalization-audit.md say who wrote and who reviewed the formalization.
+review:
+  status: agent-reviewed
+  notes: >-
+    Most recorded reviews were carried out by AI agents within the project. No external review is
+    documented. The records are in notes/shared/bcck-assertions.json.
+acknowledgements: >-
+  Alexandre Reber assisted with the formalization and supervised it together with Fabrice Baudoin.
+  Supported by the European Research Council (ERC), RanGe project, grant agreement No. 101199772.
