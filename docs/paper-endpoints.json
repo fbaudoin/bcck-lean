@@ -77,6 +77,18 @@
       ]
     },
     {
+      "id": "B-increments",
+      "label": "thm:Holder",
+      "assertion_ids": [
+        "BCCK-P116-04",
+        "BCCK-P116-05"
+      ],
+      "declarations": [
+        "BCCK.StandingAssumption.increment_moments_colored",
+        "BCCK.StandingAssumption.increment_moments_white"
+      ]
+    },
+    {
       "id": "structural-wBE",
       "label": null,
       "assertion_ids": [
@@ -113,6 +125,19 @@
       "declarations": [
         "BCCK.AmendedTheoremD.main",
         "BCCK.AmendedTheoremDWhite.main"
+      ]
+    },
+    {
+      "id": "D-constants",
+      "label": null,
+      "assertion_ids": [
+        "BCCK-P019-01"
+      ],
+      "declarations": [
+        "BCCK.StandingAssumption.theoremC_colored",
+        "BCCK.StandingAssumption.theoremC_white",
+        "BCCK.StandingAssumption.theoremD_colored",
+        "BCCK.StandingAssumption.theoremD_white"
       ]
     },
     {

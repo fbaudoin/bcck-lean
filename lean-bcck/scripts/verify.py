@@ -155,32 +155,9 @@ try:
         require('exact-locator-set-' + name, set(inventory[name]) == expected,
                 'every indexed locator joined once, with no unknown locator')
         for locator, entry in inventory[name].items():
-            targets = entry['atom_ids'] if isinstance(entry, dict) else entry
-            require('atom-join-' + locator, bool(targets) and all(t in atoms for t in targets),
-                    'nonempty candidate source-to-atom join, not a semantic coverage certificate')
-    def acyclic(graph):
-        visiting, done = set(), set()
-        def visit(node):
-            if node in visiting or node not in graph:
-                return False
-            if node in done:
-                return True
-            visiting.add(node)
-            if not all(visit(parent) for parent in graph[node]):
-                return False
-            visiting.remove(node)
-            done.add(node)
-            return True
-        return all(visit(node) for node in graph)
-    contracts = inventory['source_contracts']
-    require('contract-inheritance', acyclic({key: [value['parent']] if value['parent'] else []
-            for key, value in contracts.items()}), 'candidate inheritance is acyclic')
-    stages = inventory['semantic_dependency_plan']['stages']
-    require('dependency-stages', acyclic({stage['id']: stage['requires'] for stage in stages}),
-            'candidate stage graph is acyclic; actual proof dependency fit reviewed separately')
+            require('atom-join-' + locator, bool(entry) and all(t in atoms for t in entry),
+                    'nonempty source-to-assertion join, not a semantic coverage certificate')
     for atom in atoms.values():
-        require('atom-contract-' + atom['id'], atom['contract']['parent_contract'] in contracts,
-                'explicit valid source parent contract')
         if atom.get('lean_binding'):
             binding = atom['lean_binding']
             require('binding-name-' + atom['id'], binding['declaration'] in

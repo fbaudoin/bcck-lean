@@ -7,6 +7,11 @@ existing proof is changed by the release organization.
 
 ## Principal declarations
 
+Theorems A–D are stated from the bundled
+[Assumption 2.1](../lean-bcck/BCCK/StandingAssumption.lean) in
+[`BCCK.Paper.Statements`](../lean-bcck/BCCK/Paper/Statements.lean). These are the statements to
+read first; the table below lists the declarations they are derived from.
+
 The [paper entry point](../lean-bcck/BCCK/Paper.lean) checks the elaborated types
 and prints recursive axiom dependencies of each declaration in the
 [endpoint index](paper-endpoints.json). The selected names below are their
@@ -26,6 +31,14 @@ source-line ranges and dispositions are in the [current coverage](current-covera
 | Gasket well-posedness and scaling | [`GasketAmendedTheoremA`](../lean-bcck/BCCK/GasketAmendedTheoremA.lean), [`GasketCanonicalSolutionDilation`](../lean-bcck/BCCK/GasketCanonicalSolutionDilation.lean), [`GasketCanonicalRateDilation`](../lean-bcck/BCCK/GasketCanonicalRateDilation.lean) | Canonical form, normalized measure and heat kernel. Arbitrary integer dilations and joint indexed-family law, not just one-point distributions. Rate identity for real q ≥ 1. |
 
 ## Standing inputs and auxiliary binder review
+
+* `GasketStanding.exists_standingAssumption` proves that the canonical infinite gasket satisfies
+  `StandingAssumption` with its Hausdorff and walk dimensions. The bundled hypothesis is therefore
+  satisfiable, and Theorems A–D apply to the gasket.
+* `StandingAssumption` contains clauses (i), (ii), (iv) and (v) of Assumption 2.1. Unboundedness
+  follows from the two volume bounds and clause (iii), `P_t 1 = 1`, from the transition laws.
+  Local compactness and the geodesic property are not used. Completeness of `X` is an instance
+  argument of the statements that use it (Theorem B and the existence of a wBE exponent).
 
 * The heat kernel component record `SourceHeatKernelProperties.SemigroupData`
   carries the original L² semigroup, generator graph, self-adjointness and
@@ -52,15 +65,20 @@ source-line ranges and dispositions are in the [current coverage](current-covera
   genuine integration membership from the revised finite-window bound.
   Time-zero fields are a convention of the nonnegative-time Lean representation;
   the paper's values and uniqueness are at positive time.
-* The quantitative constant proofs use deterministic heat/volume parameters;
-  in particular the colored upper-bound proof chooses its constant explicitly
-  from the chaos estimate. The endpoint signatures put the chosen noise and
-  Hilbert basis before the existential constants. Uniformity over differing
-  noise realizations and choices is therefore not expressed by that signature
-  alone. The correspondence uses the actual deterministic witness proofs in
-  `ColoredCanonicalQuantitativeRate.bounds`, `RieszMomentLowerRate.lower`,
-  and the white quantitative modules. A stronger bundled, noise-uniform
-  signature would require a separate checked theorem, not just this index.
+* The older endpoints `AmendedTheoremC.exists_rate` and `AmendedTheoremD.main` choose the rate
+  and the constants after the noise and the Hilbert basis. The paper-level statements remove
+  this dependence. `NoiseLaw.chaos_moment_eq` shows that chaos sums with the same kernels have
+  the same real moments for any two isonormal processes over the same Hilbert space, on any two
+  complete probability spaces and with any two Hilbert bases. The exponents
+  `StandingAssumption.coloredLyapunov` and `StandingAssumption.whiteLyapunov` are therefore
+  functions of the standing data, α, β and q. `theoremC_colored` and `theoremC_white` identify
+  them with the moment limits for every noise, and no noise occurs in `theoremD_colored` or
+  `theoremD_white`. This is the dependence of constants stated before Theorem D in the paper.
+* `increment_moments_colored` and `increment_moments_white` are the increment estimate of the
+  theorem on Hölder regularity (`thm:Holder`), for every solution in the moment class. The
+  constant is chosen after the standing data, α, the wBE exponent and constant, β, the time
+  interval, the two orders, the moment order and a bound N ≥ ‖u₀‖_∞. It is chosen before the
+  probability space, the noise and the initial condition.
 * For the gasket, `GasketSourceHeatData` instantiates the original semigroup,
   generator, process and heat kernel contracts, and the canonical scaling
   theorem is about joint distributions on arbitrary indexed families.
@@ -81,4 +99,7 @@ independent atom-by-atom or kernel-level verification. The reproducible
 verification commands check hashes, coverage dispositions, endpoint names,
 elaborated types and recursive axiom dependencies; they do not automatically
 prove that an English or LaTeX sentence is equivalent to a Lean proposition.
-The full historical ledger retains earlier limitations and decisions.
+The ledger as it stood before the revision of its records, with the earlier
+limitations and decisions, is preserved at tag `v0.1.0`. The completeness of the
+division of the manuscript into 889 assertions has not been independently
+certified.

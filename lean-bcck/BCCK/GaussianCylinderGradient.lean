@@ -12,7 +12,7 @@ covariance and finite Bessel bounds derive the weighted domain criterion.
 ALL row tests and genuine source-vector totality then identify the full
 ordinary derivative, rather than only its projection onto gradient images.
 No derivative-domain, source-noise completeness or target pairing is assumed.
-The separate full conventional smooth-cylinder GRAPH CORE join remains open.
+That the smooth cylinders form a graph core is not treated in this file.
 -/
 
 @[expose] public section

@@ -12,8 +12,8 @@ Gaussian product law. Their closed L² information equals the original all-W
 information. The basis index is arbitrary; no countability, sample-space
 replacement, or equality of uncompleted raw sigma algebras is assumed.
 
-This is a law/information bridge only. It does not yet identify Gaussian damping
-with the product mixing operator or transfer its positivity improvement.
+This file concerns only the law of the coordinates and the information they generate.
+It does not identify Gaussian damping with the product mixing operator.
 -/
 
 @[expose] public section

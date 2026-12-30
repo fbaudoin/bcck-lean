@@ -6,6 +6,7 @@ public import BCCK.Paper.Regularity
 public import BCCK.Paper.Flow
 public import BCCK.Paper.Intermittency
 public import BCCK.Paper.Gasket
+public import BCCK.Paper.Statements
 
 /-! # Principal statements of the revised BCCK paper
 
@@ -64,6 +65,12 @@ source-hypothesis correspondence and its limitations.
 #check @BCCK.AmendedTheoremB.White.holder_modification
 #print axioms BCCK.AmendedTheoremB.White.holder_modification
 
+/-! ## B-increments -/
+#check @BCCK.StandingAssumption.increment_moments_colored
+#print axioms BCCK.StandingAssumption.increment_moments_colored
+#check @BCCK.StandingAssumption.increment_moments_white
+#print axioms BCCK.StandingAssumption.increment_moments_white
+
 /-! ## structural-wBE -/
 #check @BCCK.SourceStandingHeatHarnackApplication.source
 #print axioms BCCK.SourceStandingHeatHarnackApplication.source
@@ -79,6 +86,16 @@ source-hypothesis correspondence and its limitations.
 #print axioms BCCK.AmendedTheoremD.main
 #check @BCCK.AmendedTheoremDWhite.main
 #print axioms BCCK.AmendedTheoremDWhite.main
+
+/-! ## D-constants -/
+#check @BCCK.StandingAssumption.theoremC_colored
+#print axioms BCCK.StandingAssumption.theoremC_colored
+#check @BCCK.StandingAssumption.theoremC_white
+#print axioms BCCK.StandingAssumption.theoremC_white
+#check @BCCK.StandingAssumption.theoremD_colored
+#print axioms BCCK.StandingAssumption.theoremD_colored
+#check @BCCK.StandingAssumption.theoremD_white
+#print axioms BCCK.StandingAssumption.theoremD_white
 
 /-! ## kernel -/
 #check @BCCK.WhiteNonnegativeKernel.kernel

@@ -4,7 +4,7 @@ title: "BCCK Lean formalization"
 type: software
 version: 1.0.0
 repository-code: "https://github.com/fbaudoin/bcck-lean"
-license: CC-BY-4.0
+license: Apache-2.0
 authors:
   - family-names: Baudoin
     given-names: Fabrice
