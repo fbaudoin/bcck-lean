@@ -1767,9 +1767,12 @@ public import BCCK.CompositionKernelSplitting
 public import BCCK.WhiteCompositionKernelSplitting
 public import BCCK.ColoredCompositionKernelSplitting
 
-/-! # BCCK formalization entry point
+public import BCCK.Paper
 
-Coverage is recorded in `notes/shared/bcck-formalization.md`. Completed algebra
-and scalar integration do not establish the remaining analytic and stochastic
-assertions of the paper.
+/-! # BCCK full-library entry point
+
+This module imports the complete released BCCK library. For the principal
+statements use `BCCK.Paper`; current manuscript correspondence is recorded in
+`docs/current-coverage.json` and `docs/paper-review.md`. The comprehensive
+recursive-axiom audit is in `BCCK.AxiomAudit`.
 -/

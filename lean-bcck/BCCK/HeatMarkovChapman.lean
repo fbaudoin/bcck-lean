@@ -9,9 +9,8 @@ the conditional Markov identity imply weak composition. Transition laws for
 the middle time from every starting point supply unit second-row masses.
 Fubini, uniqueness of densities, and continuity then prove literal CK.
 
-This is an interface theorem, not yet a formalization of the source's complete
-Dirichlet-form/Hunt-process standing assumption. The conditional identity must
-still be extracted from a formal strong Markov contract; it is not a CK axiom.
+The conditional Markov identity is a hypothesis of this theorem. The Dirichlet form
+and the Hunt process of the standing assumption are not treated in this file.
 -/
 
 @[expose] public section

@@ -1768,6 +1768,18 @@ import all BCCK.CompositionKernelSplitting
 import all BCCK.WhiteCompositionKernelSplitting
 import all BCCK.ColoredCompositionKernelSplitting
 
+import all BCCK.Paper.Foundations
+import all BCCK.Paper.MildSolutions
+import all BCCK.Paper.Regularity
+import all BCCK.Paper.Flow
+import all BCCK.Paper.Intermittency
+import all BCCK.Paper.Gasket
+import all BCCK.NoiseLaw
+import all BCCK.StandingAssumption
+import all BCCK.GasketStanding
+import all BCCK.Paper.Statements
+import all BCCK.Paper
+
 /-! # Actual declaration and recursive axiom audit
 
 Enumerate module ownership from the elaborated environment, including private

@@ -131,7 +131,8 @@ theorem one_mem_domain_iff (γ : ℝ) (hγ : 0 < γ) (u : H) :
   rw [SpectralInverseMultiplication.mem_domain_iff_energy (ν u) γ hγ parameter
     measurable_parameter parameter_nonneg, energy_one μ p hp hn hmass hsym r C hu hc hCK]
 
-/-- Cyclic inverse candidate on the exact finite-energy domain; common operator is still pending. -/
+/-- The inverse power applied to `u`, constructed in the cyclic subspace of `u`, for `u` of finite
+inverse energy. -/
 def cyclicInverse (γ : ℝ) (hγ : 0 < γ) (u : H)
     (he : inverseEnergy μ p hp hn hmass hsym r C hu hc hCK γ u < ∞) : H :=
   J u (SpectralInverseMultiplication.inverse (ν u) γ parameter

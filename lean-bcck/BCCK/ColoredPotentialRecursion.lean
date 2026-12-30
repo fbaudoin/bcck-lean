@@ -7,7 +7,7 @@ The literal raw last-slot heat recursion and full admissible spatial Fubini
 give the signed-potential recursion on the original finite time-space measure.
 Actual source energy derives the needed spatial admissibility, and proved
 joint measurability justifies the passage from iterated to product a.e. claims.
-This is a scalar deterministic identity, not yet the randomized Itô recursion.
+This is a scalar deterministic identity. The stochastic recursion is not treated in this file.
 -/
 
 @[expose] public section

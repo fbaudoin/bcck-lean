@@ -2,6 +2,16 @@
 
 The formalization targets the 3 December 2026 revision with TeX SHA-256 `1564fa5a1dc040c7680fa11d12ed980241bba2698b98c9ee0a19e35c51ecf713` and bibliography SHA-256 `ce7d92b8e8d20aff1c29165a995c1625576af0e46399a132a04adcdada30b4aa`. The ledger has 889 stable assertion IDs. Of these, 715 have Lean dispositions and 150 have documentary dispositions. The simulation subsection contributes 16 excluded rows. Eight rows from the earlier composition and positivity arguments are superseded. The original source index, manuscript, figures, bibliography and Lake pins remain available with their original hashes. [Revised TeX](../paper-revised/bcck-formalization-revision.tex) · [Current ledger](../notes/shared/bcck-assertions.json) · [Archived source index](../notes/shared/bcck-source-index.json)
 
+## Who wrote and reviewed the formalization
+
+The [README](../README.md#ai-disclosure) says how the Lean code was produced. The `reviewer` fields of the ledger are kept as they were written. They should be read as follows.
+
+- **"Alexandre / …"** These reviews were carried out by AI agents, GPT-6.1 Sol and GPT-6.2 Sol, used by Alexandre Reber, a graduate student of Fabrice Baudoin. He assisted with the formalization and supervised it with him, but he did not carry out these reviews himself. Names such as "root assistant" or "parameters assistant" in these entries refer to the agents.
+- **"Claude (AI assistant)"** These records were written by Claude Opus 5.6 and have not been reviewed by anyone else.
+- **"Independent … review"** without a name. These records do not say who carried out the review.
+
+In all of them "independent" means separate from the author of the proof concerned. It does not indicate a review from outside the project, and the records do not document one.
+
 ## Proof correspondence
 
 - **Temporal covariance and Gaussian positivity.** `RevisedNoiseClaims` proves a.e.-in-time absolute spatial integrability and integrability of the signed pairing in time for actual temporal L² elements. It uses the original Riesz completion and admissible physical representatives. The positive-mean Ornstein–Uhlenbeck implication is proved for the original isonormal process and Gaussian coordinates. The white branch retains product-measure L². [Covariance and positivity module](../lean-bcck/BCCK/RevisedNoiseClaims.lean) · [Üstünel, Corollary 6.1.7](https://arxiv.org/pdf/1003.1649v2#page=66)
@@ -22,4 +32,21 @@ The verifier checks both manuscript editions, the revised bibliography, revised 
 
 Both preflight and the aggregate verifier passed in completeness mode. The full Lake build completed 12,403 jobs. The aggregate audit accepted 33,336 declarations and only `propext`, `Classical.choice` and `Quot.sound` in their recursive dependencies. The inputs retained their recorded hashes throughout the build and audit. All seven verifier regression tests passed. Installed pinned dependencies and existing build caches were reused, with source rehashing and fresh compilation of the promoted proofs.
 
-In the assertion ledger, historical evidence paths identify records in the original handoff. Run the [verification workflow](../.github/workflows/verify.yml) to generate a report for this release. The release ledger preserves the stable IDs and locators and uses the repository manuscript filename.
+Run the [verification workflow](../.github/workflows/verify.yml) to generate a report for this release. The release ledger preserves the stable IDs and locators and uses the repository manuscript filename.
+
+## Release organization (v1.0.0)
+
+The preceding verification counts are those of the original revised-manuscript
+release; the new release must generate its own reports. The paper-level entry
+point `BCCK.Paper` performs type and axiom checks for the principal declarations.
+See the [paper review](paper-review.md), [current coverage projection](current-coverage.json),
+[endpoint index](paper-endpoints.json) and [module guide](module-guide.md). The
+[assertion ledger](../notes/shared/bcck-assertions.json) no longer contains the
+planning fields of November 2026 (hypothesis and dependency notes, contracts,
+proof stages, open questions and completion log), which were out of date. The
+verifier checks that used only the contracts and the stage graph were removed
+with them. Every location, declaration name and file hash was kept, and so was
+the latest review record of each assertion. The previous file is preserved at tag
+`v0.1.0`. The
+release workflow checks all current source hashes and produces fresh evidence
+for the exact release commit.
